@@ -1,0 +1,169 @@
+id,level,squad,status,kind,host,guests,start,matches,formats,note,source
+1,Senior,,ftp,bilateral,PAK,SL,2022-05-24,6,"3 ODIs, 3 T20Is",,
+2,Senior,,ftp,bilateral,IRE,SA,2022-06-03,6,"3 ODIs, 3 T20Is",,
+3,Senior,,ftp,bilateral,SL,IND,2022-06-23,6,"3 ODIs, 3 T20Is",,
+4,Senior,,ftp,bilateral,ENG,SA,2022-06-27,1,1 Test,,
+5,Senior,,ftp,bilateral,ENG,SA,2022-07-11,6,"3 ODIs, 3 T20Is",,
+6,Senior,,ftp,tri,IRE,AUS + PAK,2022-07-16,4,4 T20Is,,
+162,Senior,,regional,tournament,ENG,AUS + IND + NZ + PAK + SA + SL,2022-07-29,,T20 tournament,"Commonwealth Games, Birmingham. Barbados also took part. England and New Zealand also played two warm-ups without status, not counted.",CricketArchive
+7,U19,,,bilateral,USA,WI,2022-08-08,5,5 matches,,CricketArchive
+8,A / Emerging,Emerging,,bilateral,SA,ZIM,2022-08-28,5,5 matches,,CricketArchive
+9,Senior,,ftp,bilateral,ENG,IND,2022-09-10,6,"3 ODIs, 3 T20Is",,
+168,Senior,,extra,tri,UAE,ZIM + THA + USA,2022-09-10,3,3 T20Is,"Quadrangular T20I series in Dubai with the UAE, Thailand and the USA.",CricketArchive
+10,Senior,,ftp,bilateral,WI,NZ,2022-09-19,8,"3 ODIs, 5 T20Is",,
+163,Senior,,regional,tournament,BAN,IND + PAK + SL,2022-10-01,,T20 tournament,"Women's Asia Cup, Sylhet. One Bangladesh match (v UAE) abandoned without a ball bowled.",CricketArchive
+11,Senior,,ftp,bilateral,PAK,IRE,2022-11-04,6,"3 ODIs, 3 T20Is",,
+12,U19,,,tri,IND,WI + SL,2022-11-14,5,5 matches,Quadrangular with two India U19 sides.,CricketArchive
+13,U19,,,bilateral,IND,NZ,2022-11-27,5,5 matches,,CricketArchive
+14,Senior,,ftp,bilateral,NZ,BAN,2022-12-02,6,"3 ODIs, 3 T20Is",,
+15,Senior,,ftp,bilateral,WI,ENG,2022-12-04,8,"3 ODIs, 5 T20Is",,
+16,Senior,,ftp,bilateral,IND,AUS,2022-12-09,5,5 T20Is,,
+17,U19,,,bilateral,SA,IND,2022-12-27,6,6 matches,Before the first U19 World Cup in South Africa. 2 of the 6 matches were abandoned without a ball bowled.,CricketArchive
+18,Senior,,ftp,bilateral,AUS,PAK,2023-01-16,6,"3 ODIs, 3 T20Is",3rd T20I abandoned without a ball bowled.,
+19,Senior,,ftp,tri,SA,IND + WI,2023-01-19,5,5 T20Is,,
+20,Senior,,ftp,bilateral,SL,BAN,2023-04-29,6,"3 ODIs, 3 T20Is","Rain: the 1st ODI was a no result; two ODIs were abandoned without a ball bowled, and one of them was replayed.",
+21,A / Emerging,,,tournament,HKG,PAK + SL + BAN + IND,2023-06-12,8,8 matches,"Emerging Asia Cup. Rain: several matches abandoned without a ball bowled, including the final.",CricketArchive
+22,A / Emerging,,,bilateral,ENG,AUS,2023-06-15,6,6 matches,,CricketArchive
+23,Senior,,ftp,bilateral,ENG,AUS,2023-06-22,1,1 Test,,
+24,Senior,,ftp,bilateral,WI,IRE,2023-06-26,6,"3 ODIs, 3 T20Is",,
+25,Senior,,ftp,bilateral,SL,NZ,2023-06-27,6,"3 ODIs, 3 T20Is",,
+26,Senior,,ftp,bilateral,ENG,AUS,2023-07-01,6,"3 ODIs, 3 T20Is",,
+27,Senior,,ftp,bilateral,BAN,IND,2023-07-09,6,"3 ODIs, 3 T20Is",,
+28,Senior,,ftp,bilateral,IRE,AUS,2023-07-25,3,3 ODIs,1st ODI abandoned without a ball bowled.,
+29,Senior,,ftp,bilateral,ENG,SL,2023-08-31,6,"3 ODIs, 3 T20Is",,
+30,Senior,,ftp,bilateral,PAK,SA,2023-09-01,6,"3 ODIs, 3 T20Is",,
+164,Senior,,regional,tournament,CHN,IND + PAK + SL + BAN,2023-09-19,,T20 tournament,"Asian Games, Hangzhou. Pakistan's and Bangladesh's quarter-finals were abandoned without a ball bowled.",CricketArchive
+31,Senior,,ftp,bilateral,SA,NZ,2023-09-24,6,"3 ODIs, 3 T20Is",Planned for Jan 2025 in FTP 2022-25; brought forward to Sep 2023 (ODIs were Women's Championship).,https://supersport.com/cricket/general/news/1855e360-72be-485b-906a-755d8c443cef/proteas-women-to-welcome-new-zealand-for-home-odi-and-t20i-series
+32,Senior,,ftp,bilateral,AUS,WI,2023-10-01,6,"3 ODIs, 3 T20Is",,
+33,A / Emerging,,,bilateral,PAK,WI,2023-10-24,3,3 matches,,CricketArchive
+34,Senior,,ftp,bilateral,BAN,PAK,2023-10-25,6,"3 ODIs, 3 T20Is",,
+35,A / Emerging,,,tri,PAK,WI + THA,2023-11-01,4,4 matches,"T20 tri-series, same trip as the bilateral.",CricketArchive
+36,A / Emerging,,,bilateral,PAK,THA,2023-11-08,2,2 matches,Same trip as the tri-series.,CricketArchive
+37,A / Emerging,Emerging,,bilateral,ZIM,SA,2023-11-19,6,6 matches,,CricketArchive
+38,A / Emerging,,,bilateral,IND,ENG,2023-11-29,3,3 matches,,CricketArchive
+39,Senior,,ftp,bilateral,SA,BAN,2023-12-03,6,"3 ODIs, 3 T20Is",,
+40,Senior,,ftp,bilateral,NZ,PAK,2023-12-03,6,"3 ODIs, 3 T20Is",,
+41,Senior,,ftp,bilateral,IND,ENG,2023-12-06,3,3 T20Is,,
+42,Senior,,ftp,bilateral,IND,ENG,2023-12-14,1,1 Test,,
+43,Senior,,ftp,bilateral,IND,AUS,2023-12-21,1,1 Test,,
+44,Senior,,ftp,bilateral,IND,AUS,2023-12-28,6,"3 ODIs, 3 T20Is",,
+46,Senior,,extra,bilateral,ZIM,IRE,2024-01-18,8,"3 ODIs, 5 T20Is",Zimbabwe not in FTP 2022-25 grid.,
+45,U19,,,tri,BAN,PAK + SL,2024-01-24,7,7 matches,T20 tri-series at Cox's Bazar. Pakistan v Sri Lanka (25 Jan) was abandoned without a ball bowled.,CricketArchive
+47,Senior,,ftp,bilateral,AUS,SA,2024-01-27,6,"3 ODIs, 3 T20Is",,
+48,Senior,,ftp,bilateral,AUS,SA,2024-02-15,1,1 Test,,
+49,A / Emerging,,,bilateral,NZ,ENG,2024-03-01,8,8 matches,,CricketArchive
+50,A / Emerging,Emerging,,tournament,GHA,SA,2024-03-07,5,5 matches,"African Games, Accra. Lost the final to Zimbabwe's senior side in a Super Over.",CricketArchive
+51,Senior,,regional,tournament,GHA,ZIM,2024-03-07,5,T20 tournament,"African Games, Accra. Zimbabwe's national side won gold, beating South Africa Emerging in a Super Over in the final.",ESPNcricinfo
+52,Senior,,ftp,bilateral,NZ,ENG,2024-03-19,8,"3 ODIs, 5 T20Is",,
+53,Senior,,ftp,bilateral,BAN,AUS,2024-03-21,6,"3 ODIs, 3 T20Is",,
+54,Senior,,ftp,bilateral,SA,SL,2024-03-27,6,"3 ODIs, 3 T20Is",,
+55,U19,,,tri,SL,ENG + AUS,2024-03-28,9,9 matches,T20 and one-day tri-series.,CricketArchive
+56,Senior,,ftp,bilateral,PAK,WI,2024-04-18,8,"3 ODIs, 5 T20Is",,
+57,Senior,,extra,bilateral,BAN,IND,2024-04-28,5,5 T20Is,Preparation for 2024 T20 World Cup in Bangladesh.,https://www.icc-cricket.com/news/india-to-tour-bangladesh-for-a-five-match-t20i-series
+58,Senior,,ftp,bilateral,ENG,PAK,2024-05-11,6,"3 ODIs, 3 T20Is",,
+59,A / Emerging,,,tournament,RWA,ZIM,2024-05-30,8,8 matches,Kwibuka T20 tournament.,CricketArchive
+60,Senior,,ftp,bilateral,SL,WI,2024-06-15,6,"3 ODIs, 3 T20Is",,
+61,Senior,,ftp,bilateral,IND,SA,2024-06-16,6,"3 ODIs, 3 T20Is",Postponed from 2023 because of the men's ODI World Cup in India and logistics.,https://www.espncricinfo.com/ci/content/story/1432037.html
+62,Senior,,ftp,bilateral,ENG,NZ,2024-06-26,8,"3 ODIs, 5 T20Is",,
+63,Senior,,extra,bilateral,IND,SA,2024-06-28,1,1 Test,"One-off Test added by BCCI to the planned white-ball tour. Same trip as the planned white-ball tour, so not counted as an extra trip.",https://indiatodayne.in/sport/story/multi-format-womens-series-india-to-host-south-africa-998236-2024-05-03
+64,U19,,,bilateral,WI,USA,2024-07-15,5,5 matches,,CricketArchive
+165,Senior,,regional,tournament,SL,IND + PAK + BAN,2024-07-19,,T20 tournament,"Women's T20 Asia Cup, Dambulla.",CricketArchive
+65,A / Emerging,,,bilateral,AUS,IND,2024-08-07,7,7 matches,,CricketArchive
+66,U19,,,academy,ENG,WI,2024-08-10,6,6 matches,"West Indies U19 played regional academies and intra-squad sides, not England U19.",CricketArchive
+67,Senior,,ftp,bilateral,IRE,SL,2024-08-11,5,"3 ODIs, 2 T20Is",,
+169,Senior,,extra,tri,NAM,ZIM + UAE,2024-09-06,6,6 T20Is,T20I series in Windhoek with Namibia and the UAE.,CricketArchive
+68,Senior,,ftp,bilateral,IRE,ENG,2024-09-07,5,"3 ODIs, 2 T20Is",,
+71,A / Emerging,,,bilateral,SL,BAN,2024-09-08,7,7 matches,The first one-day match was abandoned without a ball bowled.,CricketArchive
+69,Senior,,extra,bilateral,PAK,SA,2024-09-16,3,3 T20Is,Final preparation before 2024 T20 World Cup in UAE.,https://www.espncricinfo.com/ci/content/story/1448940.html
+70,Senior,,extra,bilateral,AUS,NZ,2024-09-19,3,3 T20Is,Warm-up before 2024 T20 World Cup.,https://africa.espn.com/cricket/series/22115/scorecard/1426617/australia-women-vs-new-zealand-women-1st-t20i-australia-women-vs-new-zealand-women-2024-25
+72,U19,,,bilateral,SA,IRE,2024-10-05,5,5 matches,,CricketArchive
+73,Senior,,ftp,bilateral,IND,NZ,2024-10-24,3,3 ODIs,Postponed indefinitely in 2023 (crowded Indian calendar); played Oct 2024 as ODIs only.,https://www.espncricinfo.com/ci/content/story/1454336.html
+74,Senior,,ftp,bilateral,SA,ENG,2024-11-24,6,"3 ODIs, 3 T20Is",,
+75,Senior,,ftp,bilateral,BAN,IRE,2024-11-27,6,"3 ODIs, 3 T20Is",,
+76,U19,,,bilateral,IND,SA,2024-12-03,5,5 matches,,CricketArchive
+77,Senior,,ftp,bilateral,AUS,IND,2024-12-05,3,3 ODIs,,
+78,Senior,,ftp,bilateral,SA,ENG,2024-12-15,1,1 Test,,
+79,Senior,,ftp,bilateral,IND,WI,2024-12-15,6,"3 ODIs, 3 T20Is",,
+80,U19,,,tournament,MAS,IND + PAK + BAN + SL,2024-12-15,,T20 tournament,"U19 Asia Cup, Kuala Lumpur.",CricketArchive
+81,Senior,,ftp,bilateral,NZ,AUS,2024-12-21,3,3 ODIs,1st ODI abandoned without a ball bowled.,https://www.espncricinfo.com/ci/content/series/1443558.html
+82,U19,,,bilateral,SL,BAN,2025-01-02,4,4 matches,,CricketArchive
+83,U19,,,bilateral,SA,USA,2025-01-06,3,3 matches,,CricketArchive
+84,Senior,,ftp,bilateral,IND,IRE,2025-01-10,3,3 ODIs,,
+85,Senior,,ftp,bilateral,AUS,ENG,2025-01-12,6,"3 ODIs, 3 T20Is",,
+86,Senior,,ftp,bilateral,WI,BAN,2025-01-19,6,"3 ODIs, 3 T20Is",,
+87,Senior,,ftp,bilateral,AUS,ENG,2025-01-30,1,1 Test,,
+88,Senior,,ftp,bilateral,NZ,SL,2025-03-04,6,"3 ODIs, 3 T20Is",,
+89,Senior,,ftp,bilateral,NZ,AUS,2025-03-21,3,3 T20Is,,
+90,A / Emerging,,,bilateral,AUS,ENG,2025-03-26,7,7 matches,The 3rd T20 was abandoned without a ball bowled.,CricketArchive
+91,Senior,,extra,tri,SL,IND + SA,2025-04-27,5,5 ODIs,Not in FTP; preparation for 2025 ODI World Cup.,https://www.espncricinfo.com/story/slug-1476178
+92,A / Emerging,Emerging,,bilateral,BAN,SA,2025-05-06,6,6 matches,,CricketArchive
+93,Senior,,ftp,bilateral,ENG,WI,2025-05-21,6,"3 ODIs, 3 T20Is",,
+94,A / Emerging,,,tournament,RWA,ZIM,2025-06-10,10,10 matches,Kwibuka T20 tournament.,CricketArchive
+95,A / Emerging,,,bilateral,ENG,NZ,2025-06-10,6,6 matches,,CricketArchive
+96,Senior,,ftp,bilateral,WI,SA,2025-06-11,6,"3 ODIs, 3 T20Is",,
+97,Senior,,ftp,bilateral,ENG,IND,2025-06-28,8,"3 ODIs, 5 T20Is",,
+98,A / Emerging,Emerging,,bilateral,NAM,SA,2025-07-02,7,7 matches,"Against the Namibia national side, before its T20 World Cup Africa qualifier. Missing from CricketArchive; from CSA reports.",CSA reports
+99,U19,,,bilateral,WI,USA,2025-07-10,5,5 matches,,CricketArchive
+100,Senior,,ftp,bilateral,IRE,ZIM,2025-07-20,5,"2 ODIs, 3 T20Is",Played instead of the tri-series the FTP planned in Ireland.,
+101,Senior,,extra,bilateral,IRE,PAK,2025-08-06,3,3 T20Is,"Announced May 2025; Pakistan season opener before ODI World Cup, Ireland lead-in to T20 WC qualifier.",https://www.pcb.com.pk/press-release-detail/pakistan-women-s-team-to-tour-ireland.html
+102,A / Emerging,,,bilateral,AUS,IND,2025-08-07,7,7 matches,,CricketArchive
+103,U19,,,bilateral,SL,AUS,2025-09-05,6,6 matches,,CricketArchive
+104,Senior,,ftp,bilateral,IND,AUS,2025-09-14,3,3 ODIs,,
+105,Senior,,cut,bilateral,ENG,NZ,2025-09-15,3,3 ODIs,Not played; no public explanation found (slot was just before the 2025 ODI World Cup).,
+106,Senior,,ftp,bilateral,PAK,SA,2025-09-16,3,3 ODIs,,
+107,U19,,,bilateral,SL,MAS,2025-11-10,4,4 matches,,CricketArchive
+108,Senior,,ftp,bilateral,SA,IRE,2025-12-05,6,"3 ODIs, 3 T20Is",3rd T20I abandoned without a ball bowled.,
+109,U19,,,bilateral,BAN,PAK,2025-12-05,5,5 matches,,CricketArchive
+110,Senior,,cut,bilateral,IND,BAN,2025-12-15,6,"3 ODIs, 3 T20Is",Postponed by BCCI (Nov 2025) amid India-Bangladesh political tensions. Not rescheduled by December 2026.,https://www.espncricinfo.com/ci/content/story/1511707.html
+111,Senior,,extra,bilateral,IND,SL,2025-12-21,5,5 T20Is,BCCI replacement for the postponed Bangladesh series; prep for 2026 T20 World Cup.,https://www.espncricinfo.com/ci/content/story/1513532.html
+112,U19,,,tri,SA,ZIM,2026-01-10,4,4 matches,Tri-series; the third side was a CSA Youth XI.,CricketArchive
+113,Senior,,ftp,bilateral,SA,PAK,2026-02-10,6,"3 ODIs, 3 T20Is",,
+170,A / Emerging,,,tournament,THA,IND + PAK + BAN + SL,2026-02-13,,T20 tournament,"Women's Asia Cup Rising Stars, Bangkok.",CricketArchive
+114,Senior,,ftp,bilateral,AUS,IND,2026-02-15,6,"3 ODIs, 3 T20Is",,
+115,Senior,,ftp,bilateral,WI,SL,2026-02-20,6,"3 ODIs, 3 T20Is",,
+116,Senior,,ftp,bilateral,NZ,ZIM,2026-02-25,6,"3 ODIs, 3 T20Is",,
+118,Senior,,ftp,bilateral,AUS,IND,2026-03-06,1,1 Test,,
+119,Senior,,cut,bilateral,WI,AUS,2026-03-15,1,1 Test,Cancelled weeks before by CWI to maximise white-ball readiness before the T20 World Cup.,https://www.wisden.com/cricket-news/why-england-women-cancelled-caribbean-test-ultimately-about-money
+120,Senior,,ftp,bilateral,NZ,SA,2026-03-15,8,"3 ODIs, 5 T20Is",,
+121,Senior,,camp,camp,SA,ENG,2026-03-16,5,5 intra-squad matches,England squad of about 30 played five matches against itself (Team Brittin v Team Heyhoe-Flint) at Centurion and Benoni. No opponent.,CricketArchive
+122,Senior,,ftp,bilateral,WI,AUS,2026-03-19,6,"3 ODIs, 3 T20Is",,
+117,U19,,,tournament,NGA,SA + ZIM,2026-03-21,6,6 matches,"NCF Women's T20I Invitational (Patricia Kambarami Cup), Lagos, with Nigeria, Rwanda and Ghana. South Africa U19 finished third.",CricketArchive
+123,U19,,,tri,AUS,ENG + SL,2026-04-02,10,9 matches + 1 warm-up,Tri-series in Brisbane and Robina with Sri Lanka U19.,CricketArchive
+124,Senior,,extra,bilateral,SA,IND,2026-04-17,5,5 T20Is,Final preparation before 2026 T20 World Cup in England.,https://www.espncricinfo.com/ci/content/story/1520250.html
+125,Senior,,ftp,bilateral,BAN,SL,2026-04-20,6,"3 ODIs, 3 T20Is",,
+126,Senior,,ftp,bilateral,PAK,ZIM,2026-05-04,6,"3 ODIs, 3 T20Is",,
+127,Senior,,ftp,bilateral,ENG,NZ,2026-05-10,6,"3 ODIs, 3 T20Is",The T20Is replaced the tri-series the FTP planned in England.,https://www.icc-cricket.com/news/england-unveil-blockbuster-schedule-for-summer-of-2026
+128,A / Emerging,,,bilateral,SL,NZ,2026-05-10,6,6 matches,,CricketArchive
+129,Senior,,ftp,tri,IRE,PAK + WI,2026-05-28,6,6 T20Is,"Castle Avenue, Dublin. The FTP listed 4 T20Is; 6 were played.",CricketArchive
+130,Senior,,ftp,bilateral,ENG,IND,2026-05-28,3,3 T20Is,Replaces India's place in the planned May 2026 England tri-series.,https://www.icc-cricket.com/news/england-unveil-blockbuster-schedule-for-summer-of-2026
+131,Senior,,extra,tri,SCO,BAN + NED,2026-05-30,4,4 T20Is,Preparation for 2026 T20 World Cup in England.,https://www.icc-cricket.com/tournaments/womens-t20-worldcup-2026/news/scotland-tri-series-to-boost-women-s-t20wc-preparations
+132,A / Emerging,,,tournament,RWA,ZIM,2026-06-08,9,9 matches,Kwibuka T20 tournament.,CricketArchive
+133,A / Emerging,,,bilateral,ENG,IND,2026-06-10,6,6 matches,,CricketArchive
+134,U19,,,bilateral,IND,SL,2026-06-15,6,6 matches,,CricketArchive
+135,U19,,,bilateral,PAK,SA,2026-07-05,5,5 matches,,CricketArchive
+136,Senior,,ftp,bilateral,ENG,IND,2026-07-10,1,1 Test,,
+137,Senior,,ftp,bilateral,IRE,WI,2026-07-10,3,3 ODIs,,
+138,Senior,,ftp,bilateral,SL,PAK,2026-07-23,6,"3 ODIs, 3 T20Is",,
+139,A / Emerging,Emerging,,bilateral,SA,BAN,2026-07-29,6,6 matches,One T20 (11 Aug) was abandoned without a ball bowled.,CricketArchive
+140,A / Emerging,Emerging,,academy,ENG,IRE,2026-08-24,5,5 scheduled matches (1 abandoned),"Emerging Ireland invited into the ECB Super 4s at Loughborough; played ECB pathway sides (Green, Black, Blue), not an England team.",Cricket Ireland; CricketEurope
+166,Senior,,regional,tournament,UAE,IND + PAK + SL + BAN,2026-08-28,,T20 tournament,"Women's T20 Asia Cup, Dubai.",CricketArchive
+141,Senior,,ftp,bilateral,ENG,IRE,2026-09-01,3,3 ODIs,,
+142,U19,,,academy,ENG,IRE,2026-09-01,2,2 matches,"Ireland U19 played Yorkshire Academy, not England U19.",CricketArchive
+161,Senior,,cut,bilateral,ENG,IRE,2026-09-01,3,3 T20Is,The FTP had 3 T20Is alongside the ODIs. The tour was announced in 2025 as three ODIs only; no reason was given for leaving out the T20Is.,https://cricketireland.ie/odi-series-versus-england-women-confirmed
+143,A / Emerging,,,bilateral,IND,AUS,2026-09-10,7,7 matches,,CricketArchive
+144,Senior,,extra,bilateral,ZIM,SA,2026-09-11,5,5 T20Is,First-ever SA women tour of Zimbabwe; development tour.,https://www.icc-cricket.com/news/zimbabwe-announce-dates-for-landmark-proteas-series-at-home
+167,Senior,,regional,tournament,JPN,IND + PAK + SL + BAN,2026-09-17,,T20 tournament,"Asian Games, Aichi-Nagoya. Bangladesh's quarter-final was abandoned without a ball bowled.",CricketArchive
+145,Senior,,ftp,bilateral,ZIM,WI,2026-09-24,6,"3 ODIs, 3 T20Is",,
+146,U19,,,tri,PAK,SL + BAN,2026-10-05,10,10 matches,,CricketArchive
+147,Senior,,ftp,bilateral,AUS,BAN,2026-10-09,3,3 ODIs,ODIs played as planned.,https://africa.espn.com/cricket/story/_/id/49024872/australia-change-nz-bangladesh-home-series-due-women-champions-trophy
+148,U19,,,bilateral,NAM,IRE,2026-10-10,4,4 matches,,CricketArchive
+149,Senior,,cut,bilateral,AUS,BAN,2026-10-15,3,3 T20Is,T20I leg scrapped because of the rescheduled 2027 Champions Trophy; ODIs kept.,https://africa.espn.com/cricket/story/_/id/49024872/australia-change-nz-bangladesh-home-series-due-women-champions-trophy
+150,Senior,,ftp,bilateral,IND,ZIM,2026-10-16,6,"3 ODIs, 3 T20Is",,
+151,Senior,,ftp,bilateral,AUS,NZ,2026-10-18,3,3 T20Is,NZ's planned Feb-Mar 2027 T20Is moved forward into the dates of Bangladesh's scrapped T20Is (2027 Champions Trophy reschedule).,https://africa.espn.com/cricket/story/_/id/49024872/australia-change-nz-bangladesh-home-series-due-women-champions-trophy
+152,U19,,,bilateral,IND,ENG,2026-11-05,5,5 matches,,CricketArchive
+153,A / Emerging,,,bilateral,IND,ENG,2026-11-20,7,7 matches,,CricketArchive
+158,Senior,,ftp,bilateral,WI,PAK,2026-12-08,6,"3 ODIs, 3 T20Is",,CricketArchive
+154,Senior,,ftp,bilateral,SA,IND,2026-12-09,7,"1 Test, 3 ODIs, 3 T20Is","Test 9–12 Dec, ODIs 16–22 Dec, T20Is 26–30 Dec (the T20Is were added in August 2026).",CricketArchive
+160,Senior,,ftp,bilateral,NZ,BAN,2026-12-10,6,"3 ODIs, 3 T20Is",,CricketArchive
+171,U19,,,tournament,UAE,IND + PAK + BAN + SL,2026-12-11,,T20 tournament,"U19 Asia Cup, Dubai.",CricketArchive
+159,Senior,,ftp,bilateral,SL,AUS,2026-12-15,3,3 ODIs,,CricketArchive

@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Women's cricket tours, 2022–2026</title>
+<meta name="description" content="An interactive map of who toured whom in women's cricket, May 2022 to December 2026: FTP series, extra series, A, Emerging and U19 tours.">
+<!-- Fill these in once the page has its address, then remove the comment marks.
+<link rel="canonical" href="https://YOUR-ADDRESS/">
+<meta property="og:url" content="https://YOUR-ADDRESS/">
+<meta property="og:image" content="https://YOUR-ADDRESS/preview.png">
+-->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Women's cricket tours, 2022–2026">
+<meta property="og:description" content="Who toured whom in women's cricket, May 2022 to December 2026, on an interactive map.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/tours.css">
+</head>
+<body>
+<main class="tours-page">
+  <h1 class="wca-section-title">Women's cricket tours, 2022–2026</h1>
+  <div class="wca-tab-nav" role="tablist" aria-label="Views">
+    <button type="button" class="nav-link active" role="tab" id="tab-map" aria-controls="panel-map" aria-selected="true">Map</button>
+    <button type="button" class="nav-link" role="tab" id="tab-series" aria-controls="panel-series" aria-selected="false" tabindex="-1">Extra and cut series</button>
+  </div>
+
+  <div id="panel-map" role="tabpanel" aria-labelledby="tab-map">
+  <p class="wca-intro">Every line is a tour, drawn from the visiting team to the host. To focus on a country, pick it on the map or in the Country menu. To compare two, shift-click a second country or choose it in the “vs” menu.</p>
+  <noscript><p class="wca-intro"><b>The map needs JavaScript.</b> The full list of tours is in <a href="data/tours.csv">tours.csv</a>.</p></noscript>
+
+  <div class="wca-filter-line" id="filters">
+    <span class="wca-filter-item"><span class="wca-filter-label" id="lbl-level">Level</span>
+      <span class="wca-seg" data-group="level" role="group" aria-labelledby="lbl-level">
+        <button type="button" class="wca-seg-btn" data-val="Senior"><i aria-hidden="true" class="ln" style="--c:var(--lv-senior)"></i>Senior</button>
+        <button type="button" class="wca-seg-btn" data-val="A"><i aria-hidden="true" class="ln" style="--c:var(--lv-a)"></i>A or Emerging</button>
+        <button type="button" class="wca-seg-btn" data-val="U19"><i aria-hidden="true" class="ln" style="--c:var(--lv-u19)"></i>U19</button>
+      </span>
+    </span>
+    <span class="wca-filter-line-sep" aria-hidden="true">|</span>
+    <span class="wca-filter-item"><span class="wca-filter-label" id="lbl-status">Senior cricket</span><button type="button" class="help-btn" aria-expanded="false" aria-controls="help-status" aria-label="What the senior cricket options means">?</button>
+      <span class="wca-seg" data-group="status" role="group" aria-labelledby="lbl-status">
+        <button type="button" class="wca-seg-btn" data-val="ftp">In the FTP</button>
+        <button type="button" class="wca-seg-btn" data-val="extra">Beyond the FTP</button>
+        <button type="button" class="wca-seg-btn" data-val="regional">Regional events and games</button>
+        <button type="button" class="wca-seg-btn" data-val="cut">Cut</button>
+        <button type="button" class="wca-seg-btn" data-val="camp">Overseas camp</button>
+      </span>
+    </span>
+    <span class="wca-filter-line-sep" aria-hidden="true">|</span>
+    <span class="wca-filter-item long-item">
+      <span class="wca-seg" data-group="big3">
+        <button type="button" class="wca-seg-btn" data-val="1">Include tours between England, Australia and India</button>
+      </span><button type="button" class="help-btn" aria-expanded="false" aria-controls="help-big3" aria-label="What including tours between England, Australia and India means">?</button>
+    </span>
+    <span class="wca-filter-line-sep" aria-hidden="true">|</span>
+    <span class="wca-filter-item"><span class="wca-filter-label">Years</span>
+      <select id="yearFrom" class="wca-inline-select" aria-label="From year"></select>
+      <span class="wca-filter-line-op">to</span>
+      <select id="yearTo" class="wca-inline-select" aria-label="To year"></select>
+    </span>
+    <span class="wca-filter-line-sep" aria-hidden="true">|</span>
+    <span class="wca-filter-item"><span class="wca-filter-label">Country</span>
+      <select id="teamA" class="wca-inline-select" aria-label="Focus on"></select>
+      <span class="wca-filter-line-op">vs</span>
+      <select id="teamB" class="wca-inline-select" aria-label="Compare with"></select>
+    </span>
+  </div>
+
+  <div class="filter-help">
+    <div class="help-text" id="help-status" hidden><button type="button" class="help-close" aria-label="Close">×</button><ul>
+        <li><b>Beyond the FTP:</b> series boards arranged on top of the FTP.</li>
+        <li><b>Regional events and games:</b> regional championships such as the Asia Cups, and multi-sport games such as the Commonwealth, Asian and African Games. A board chose to take part, so they count as trips, but not as beyond the FTP.</li>
+        <li><b>Cut:</b> series in the FTP or announced, then cancelled.</li>
+        <li><b>Overseas camp:</b> a squad travelling abroad to play matches within itself, against no other team.</li>
+      </ul><p>These only apply to senior cricket; the FTP doesn't cover A, Emerging or U19 tours. <a href="#method">More in How this was counted</a>.</p></div>
+    <div class="help-text" id="help-big3" hidden><button type="button" class="help-close" aria-label="Close">×</button><p>England, Australia and India play each other more often than anyone else. Untick this to hide series played only between these three, which shows everyone else's tours more clearly. A series that also includes another team stays on the map. <a href="#method">More in How this was counted</a>.</p></div>
+  </div>
+
+  <figure class="wca-card share" id="share">
+    <div class="share-head">
+      <h2 id="viewTitle" class="share-title">All teams</h2>
+      <p id="viewSub" class="share-sub"></p>
+    </div>
+    <div class="mapbox">
+      <svg id="map" role="group" aria-label="World map of tours. Each team marker is a button that focuses on that team. Every tour is also listed in the table below the map."></svg>
+      <div class="tip" id="tip" aria-hidden="true"></div>
+      <div class="zoombtns">
+        <button type="button" id="zoomIn" aria-label="Zoom in">+</button>
+        <button type="button" id="zoomOut" aria-label="Zoom out">−</button>
+        <button type="button" id="zoomReset" aria-label="Reset zoom">⟲</button>
+      </div>
+    </div>
+    <div class="strip" id="statStrip"></div>
+    <div class="keys">
+      <div class="teamlegend" id="teamLegend" hidden></div>
+      <div class="legend">
+        <span class="lvl"><i aria-hidden="true" class="ln" style="--c:var(--lv-senior)"></i>Senior</span>
+        <span class="lvl"><i aria-hidden="true" class="ln" style="--c:var(--lv-a)"></i>A or Emerging</span>
+        <span class="lvl"><i aria-hidden="true" class="ln" style="--c:var(--lv-u19)"></i>U19</span>
+        <span><i aria-hidden="true" class="ln dash"></i>Tri-series or tournament</span>
+        <span><i aria-hidden="true" class="ln dot"></i>Vs academies or ECB pathway sides / internal camp</span>
+        <span><i aria-hidden="true" class="ln cut"></i>Cut (not played)</span>
+        <span>Arrow points to the host</span>
+      </div>
+    </div>
+    <figcaption class="share-foot">Data: ICC FTP, ESPNcricinfo, CricketArchive, board reports</figcaption>
+  </figure>
+
+  <div class="tours-actions">
+    <button type="button" class="wca-show-all" id="copyLink">Copy link to this view</button>
+    <button type="button" class="wca-btn-primary" id="saveImg">Save image</button>
+    <span id="actionMsg" class="msg" role="status"></span>
+  </div>
+
+  <p class="visually-hidden" id="liveMsg" aria-live="polite"></p>
+
+  <section class="detail" id="detail"></section>
+
+  <section id="toursSection">
+    <h2 class="wca-h2" id="toursTitle">Tours shown</h2>
+    <div class="wca-table-container tablebox">
+      <table class="wca-plain-table" id="tourTable">
+        <thead><tr><th scope="col">Start</th><th scope="col">Level</th><th scope="col">Host</th><th scope="col">Visitors</th><th scope="col">Matches</th><th scope="col">FTP</th><th scope="col">Note</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="about" id="method">
+    <h2 class="wca-h2">How this was counted</h2>
+    <ul>
+      <li><b>Window:</b> series due to start between May 2022 (the first women's FTP) and 31 December 2026.</li>
+      <li><b>Matches</b> are those scheduled: a match abandoned without a ball bowled still counts, and the tour list notes it.</li>
+      <li><b>A and Emerging</b> sides are counted as one level. The tour list says which name each played under.</li>
+      <li><b>Moved or reshaped</b> FTP series still count as in the FTP. When only part of a series was dropped, such as a T20I leg, that part shows as a separate cut line.</li>
+      <li><b>Trips away</b> count each journey once: tours by the same side to the same host within 30 days, or marked as the same visit, are one trip. An overseas camp, where a squad travels to play only against itself, is shown on the map but isn't a tour, so it isn't counted. <b>Countries visited</b> counts different hosts. <b>Opponents</b> are teams actually played. At multi-team tournaments a team is linked only to the venue, on the map and in these counts, because not every team played every other.</li>
+      <li><b>ICC events</b> (World Cups, Champions Trophies and qualifiers, at any level) are not shown: teams qualify for them rather than choose them. Everything else a board chose to enter is: tours, invitational tournaments such as Kwibuka, regional championships such as the Asia Cups, and multi-sport games. Senior regional championships and games are a category of their own, and never count as beyond the FTP.</li>
+      <li><b>Known gaps:</b> CricketArchive misses some Associate tours. South Africa Emerging in Namibia (July 2025) and Emerging Ireland at the ECB Super 4s (August 2026) came from board reports.</li>
+      <li><b>Sources:</b> ICC women's FTPs 2022–25 and 2025–29, ESPNcricinfo, CricketArchive, board announcements. Data: <a href="data/tours.csv">tours.csv</a>. Map: Natural Earth.</li>
+    </ul>
+  </section>
+  </div>
+
+  <section id="panel-series" role="tabpanel" aria-labelledby="tab-series" hidden>
+    <h2 class="wca-h2">Extra series played, and planned series lost</h2>
+    <p class="wca-intro">Senior bilateral and tri-series, May 2022 to December 2026. Extra series were arranged beyond the FTP. Planned series lost are FTP series, or parts of them, that were cut. Both count for every team in the series, whichever board arranged or cut it. Zimbabwe count only from 2025, when they joined the FTP.</p>
+    <div class="series-ctl"><button type="button" class="wca-show-all" id="showSeries">Show all series</button><button type="button" class="wca-show-all" id="hideSeries">Hide all series</button></div>
+    <div class="wca-table-container tablebox">
+      <table class="wca-plain-table series-table">
+        <thead><tr><th scope="col">Team</th><th scope="col" class="num">Extra series played</th><th scope="col" class="num">Planned series lost</th><th scope="col" class="num">Net matches</th></tr></thead>
+        <tbody id="seriesBody"></tbody>
+      </table>
+    </div>
+    <p class="wca-intro">Net matches are matches in extra series played minus matches in planned series lost. The table doesn’t say who decided each change; where that is known, it is in the series notes.</p>
+  </section>
+</main>
+
+<script defer src="https://cdn.jsdelivr.net/npm/d3@7.9.2/dist/d3.min.js" integrity="sha384-LxfWGZyh6PaLjBRPf7NWiEYs9Mn0UQ6ZmqbLLZhxlOBBNWF2a2K0Pfc5efkrNnhQ" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js" integrity="sha384-Ukv1p/xTma6P4/2bY5KzWBw+ydSpXmhCMtyciIQVDJ1RmOxtCYNMF1uXT9T63H67" crossorigin="anonymous"></script>
+<script defer src="app.js"></script>
+</body>
+</html>

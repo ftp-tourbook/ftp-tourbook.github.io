@@ -1,0 +1,201 @@
+/* Tours map page. Colours come from site.css tokens, except the A and U19 line colours:
+   the site's sage and mustard were too close to orange and each other where many lines overlap. */
+:root {
+    --lv-senior: var(--wca-orange);   /* first data colour */
+    --lv-a: #233D7A;                  /* navy: 8.2:1 against the map */
+    --lv-u19: #1F8A84;                /* teal: 3.3:1 against the map */
+    --team-a: var(--wca-accent);      /* compared team one: rust */
+    --team-b: var(--wca-header);      /* compared team two: blue */
+}
+
+.tours-page { max-width: 1240px; margin: 0 auto; padding: 2rem 1.25rem 3rem; font-family: var(--wca-font-body); }
+.tours-page .wca-section-title { font-size: clamp(1.5rem, 3vw, 2rem); }
+
+/* filter line: the label sits above its options when the line wraps on a phone */
+.tours-page .wca-filter-line { display: flex; flex-wrap: wrap; align-items: center; gap: 0.2rem 0.6rem; }
+.tours-page .wca-filter-item { gap: 0.6rem; }
+/* Filter toggles: a tick box shows on or off. site.css shows "on" as plain dark text and "off" as a blue
+   link, which reads backwards, so here off options are dimmed and on options are ink with a filled tick. */
+.tours-page .wca-seg { gap: 0.25rem 1rem; flex-wrap: wrap; }
+.tours-page .wca-seg-btn {
+    display: inline-flex; align-items: center; gap: 0.4rem;
+    padding: 0.2rem 0; min-height: 2rem; border: 0;
+    color: var(--wca-text-dim); font-weight: 600;
+}
+.tours-page .wca-seg-btn:hover { color: var(--wca-text); border-bottom-color: transparent; }
+.tours-page .wca-seg-btn .ln { width: 1.1rem; opacity: .4; }
+.tours-page .wca-seg-btn.active { color: var(--wca-text); }
+.tours-page .wca-seg-btn.active .ln { opacity: 1; }
+.tours-page .wca-seg-btn::before {
+    content: ""; width: 0.95rem; height: 0.95rem; flex: none; box-sizing: border-box;
+    border: 1.5px solid var(--wca-text-dim); border-radius: 3px; background: var(--wca-surface);
+}
+.tours-page .wca-seg-btn:hover::before { border-color: var(--wca-text); }
+.tours-page .wca-seg-btn.active::before {
+    border-color: var(--wca-header);
+    background: var(--wca-header) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2.5 6.2l2.3 2.3 4.7-5' fill='none' stroke='%23FBF8F0' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 100% no-repeat;
+}
+.ln { display: inline-block; width: 1.4rem; height: 0; border-top: 3px solid var(--c, var(--wca-text)); vertical-align: middle; }
+.ln.dash { border-top-style: dashed; --c: var(--wca-text); }
+.ln.dot { border-top-style: dotted; --c: var(--wca-text); }
+/* cut: a thin solid grey line ending in a cross, matching the map */
+.ln.cut { position: relative; border-top: 1.5px solid var(--wca-text-dim); margin-right: 0.35rem; }
+.ln.cut::after { content: "×"; position: absolute; right: -0.45rem; top: -0.78rem; font: 700 0.95rem/1 var(--wca-font-body); color: var(--wca-text-dim); }
+
+/* the shareable frame */
+.share { margin: 0; padding: 1.25rem 1.5rem 1rem; }
+.share-head { margin-bottom: 0.75rem; }
+.share-title { font-family: var(--wca-font-display); font-weight: 700; font-size: clamp(1.4rem, 3vw, 2rem); color: var(--wca-text); margin: 0; }
+.share-sub { margin: 0.25rem 0 0; color: var(--wca-text-dim); font-size: 0.95rem; }
+.mapbox { position: relative; background: var(--wca-surface); border: 1px solid var(--wca-border); border-radius: var(--wca-radius); overflow: hidden; }
+/* one finger scrolls the page; two fingers move or zoom the map (see the zoom filter in app.js) */
+#map { display: block; width: 100%; height: auto; touch-action: pan-x pan-y; }
+.country { fill: var(--wca-surface-raised); stroke: var(--wca-surface); stroke-width: .5; }
+.country.team { fill: var(--wca-border); }
+.country.focus { fill: color-mix(in srgb, var(--team-a) 30%, var(--wca-bg)); }
+.country.compare { fill: color-mix(in srgb, var(--team-b) 30%, var(--wca-bg)); }
+.country.clickable { cursor: pointer; }
+.arc { fill: none; stroke-linecap: round; opacity: .85; }
+.arc:hover { opacity: 1; }
+.arc.faded { opacity: .07; }
+.node circle { fill: var(--wca-surface); stroke: var(--wca-text); stroke-width: 1.2; cursor: pointer; }
+/* the invisible tap area: more specific than the .node.focus / .node.nonftp circle rules below */
+.tours-page .node circle.hit { fill: transparent; stroke: none; pointer-events: all; }
+.node.venue rect { fill: var(--wca-surface); stroke: var(--wca-text-dim); stroke-width: 1.2; }
+.node.nonftp circle { stroke: var(--wca-text-dim); stroke-dasharray: 3 2; }
+.node text { font: 700 10px var(--wca-font-body); fill: var(--wca-text); pointer-events: none; paint-order: stroke; stroke: var(--wca-surface); stroke-width: 3px; }
+.node.focus circle { fill: var(--team-a); stroke: var(--team-a); }
+.node.compare circle { fill: var(--team-b); stroke: var(--team-b); }
+.node.faded { opacity: .35; }
+.node:focus { outline: none; }
+.node:focus-visible circle, .node:focus-visible rect { stroke: var(--wca-link); stroke-width: 3; }
+.node:focus-visible text { fill: var(--wca-link); }
+.tip { position: absolute; pointer-events: none; background: var(--wca-text); color: var(--wca-bg); font: 400 0.82rem/1.4 var(--wca-font-body); padding: 0.5rem 0.65rem; border-radius: var(--wca-radius-sm); max-width: 280px; opacity: 0; transition: opacity .1s; }
+.zoombtns { position: absolute; right: 0.6rem; top: 0.6rem; display: flex; flex-direction: column; gap: 0.35rem; }
+.zoombtns button { width: 2.5rem; height: 2.5rem; border-radius: var(--wca-radius-sm); border: 1px solid var(--wca-border); background: var(--wca-surface); font: 700 1.05rem var(--wca-font-body); color: var(--wca-text); cursor: pointer; }
+.zoombtns button:hover { border-color: var(--wca-text); }
+
+/* site.css removes the outline from inline selects; put a visible one back for keyboard users */
+.tours-page .wca-inline-select:focus-visible,
+.tours-page button:focus-visible,
+.tours-page a:focus-visible { outline: 2px solid var(--wca-link); outline-offset: 2px; }
+
+.visually-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+.strip { margin-top: 0.9rem; }
+.dotc { width: 0.7rem; height: 0.7rem; border-radius: 50%; display: inline-block; margin-right: 0.45rem; vertical-align: 0.05em; }
+.stat-scroll { overflow-x: auto; }
+.stat-table { border-collapse: collapse; font-size: 0.9rem; color: var(--wca-text); font-variant-numeric: tabular-nums; }
+.stat-table th, .stat-table td { padding: 0.35rem 0.9rem 0.35rem 0; text-align: left; white-space: nowrap; }
+.stat-table thead th { font-size: 0.8rem; font-weight: 600; color: var(--wca-text-dim); vertical-align: bottom; }
+.stat-table thead th.grp { text-align: center; border-bottom: 1px solid var(--wca-border); padding-bottom: 0.2rem; }
+.stat-table thead tr:last-child th, .stat-table thead tr:only-child th { border-bottom: 1px solid var(--wca-text-dim); }
+.stat-table thead th[rowspan] { border-bottom: 1px solid var(--wca-text-dim); }
+.stat-table tbody th { font-weight: 700; padding-right: 1.5rem; }
+.stat-table tbody tr + tr > * { border-top: 1px solid var(--wca-border); }
+.stat-table .num { text-align: right; }
+.stat-table td.strong { font-weight: 700; }
+.stat-table .sub { font-weight: 500; }
+/* a little air before each new group of columns */
+.stat-table .gstart { padding-left: 1.4rem; }
+.stat-notes { font-size: 0.85rem; color: var(--wca-text-dim); margin: 0.5rem 0 0; }
+.strip .empty { margin: 0; color: var(--wca-text-dim); font-size: 0.9rem; }
+
+.keys { display: flex; flex-direction: column; gap: 0.35rem; margin-top: 0.8rem; }
+.teamlegend { display: flex; flex-direction: column; gap: 0.25rem; font-size: 0.82rem; color: var(--wca-text); }
+.tl-row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.2rem 0.9rem; }
+.tl-row span { display: inline-flex; align-items: center; gap: 0.35rem; }
+.tl-team { font-weight: 700; min-width: 7rem; }
+.legend { display: flex; flex-wrap: wrap; gap: 0.2rem 1rem; font-size: 0.8rem; color: var(--wca-text-dim); }
+.legend span { display: inline-flex; align-items: center; gap: 0.35rem; }
+.legend .lvl[hidden] { display: none; }
+.share-foot { margin-top: 0.75rem; padding-top: 0.6rem; border-top: 1px solid var(--wca-border); font-size: 0.78rem; color: var(--wca-text-dim); }
+
+.tours-actions { display: flex; align-items: center; gap: 1.25rem; margin: 0.9rem 0 0; }
+.tours-actions .wca-show-all { margin-top: 0; }
+.msg { font-size: 0.85rem; color: var(--wca-text-dim); }
+
+/* below the frame */
+.detail { margin-top: 1.5rem; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 0.75rem; }
+.cards .wca-card { padding: 1.1rem 1.25rem; }
+.cards h3 { font-family: var(--wca-font-display); font-weight: 700; font-size: 1.15rem; margin: 0 0 0.5rem; }
+.played { font-size: 0.9rem; margin: 0 0 0.6rem; }
+.played b { font-weight: 700; }
+.sortbtn { background: none; border: 0; padding: 0; font: 700 0.9rem var(--wca-font-body); color: var(--wca-text); cursor: pointer; }
+.sortbtn.on { color: var(--wca-accent); }
+.teambtn { background: none; border: 0; padding: 0; font: 600 0.9rem var(--wca-font-body); color: var(--wca-link); cursor: pointer; text-align: left; }
+.teambtn:hover { color: var(--wca-link-hover); text-decoration: underline; }
+.tablebox { padding: 0; overflow-x: auto; }
+.tablebox .wca-plain-table { margin: 0; }
+.lvmark { display: inline-block; width: 0.65rem; height: 0.65rem; border-radius: 2px; margin-right: 0.4rem; }
+.wca-plain-table td.note { color: var(--wca-text-dim); min-width: 16rem; }
+.about { max-width: 52rem; font-size: 0.92rem; color: var(--wca-text); }
+.about li { margin-bottom: 0.35rem; }
+
+@media (max-width: 767px) {
+    .tours-page { padding: 1.25rem 0.75rem 2rem; }
+    .tours-page .wca-filter-item { flex-wrap: wrap; white-space: normal; }
+    .tours-page .wca-seg-btn { min-height: 2.5rem; }
+    .share { padding: 0.9rem 0.8rem 0.75rem; }
+    .zoombtns button { width: 2.75rem; height: 2.75rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .tip { transition: none; }
+}
+
+/* the one long toggle label may wrap on narrow screens */
+.tours-page [data-group="big3"] .wca-seg-btn { white-space: normal; text-align: left; }
+
+/* phones: team names stay put while the numbers scroll sideways */
+@media (max-width: 767px) {
+    .stat-table th:first-child { position: sticky; left: 0; z-index: 1; background: var(--wca-surface); padding-right: 0.9rem; }
+    .stat-table tbody th { white-space: normal; min-width: 6.5rem; }
+}
+
+.now { display: inline-block; margin-left: 0.3rem; font-size: 0.75rem; font-weight: 700; color: var(--wca-accent); text-transform: lowercase; }
+
+/* the "?" explanations beside the filters */
+.help-btn { width: 1.15rem; height: 1.15rem; margin-left: 0.3rem; padding: 0; border: 1.5px solid var(--wca-text-dim); border-radius: 50%;
+            background: none; color: var(--wca-text-dim); font: 700 0.72rem/1 var(--wca-font-body); cursor: pointer; flex: none; position: relative; }
+.help-btn::after { content: ""; position: absolute; inset: -0.6rem; }  /* bigger target for fingers */
+.help-btn:hover, .help-btn[aria-expanded="true"] { border-color: var(--wca-link); color: var(--wca-link); }
+.help-btn[aria-expanded="true"] { background: var(--wca-link); color: var(--wca-surface); }
+.filter-help { max-width: 46rem; }
+.help-text { position: relative; margin: 0.4rem 0 0.6rem; padding: 0.7rem 2.2rem 0.7rem 0.9rem; background: var(--wca-surface);
+             border: 1px solid var(--wca-border); border-radius: var(--wca-radius-sm); font-size: 0.88rem; line-height: 1.5; }
+.help-text p { margin: 0; }
+.help-text ul { margin: 0.4rem 0; padding-left: 1.1rem; }
+.help-text li { margin-bottom: 0.2rem; }
+.help-close { position: absolute; top: 0.35rem; right: 0.4rem; width: 1.75rem; height: 1.75rem; border: 0; background: none;
+              color: var(--wca-text-dim); font: 400 1.2rem/1 var(--wca-font-body); cursor: pointer; border-radius: var(--wca-radius-sm); }
+.help-close:hover { color: var(--wca-text); }
+/* inside the wrapped filter row on phones, an open explanation takes the full width */
+.wca-filter-line > .help-text { flex: 1 1 100%; margin: 0.1rem 0 0.4rem; }
+.tours-page .wca-filter-item.long-item { flex-wrap: nowrap; align-items: flex-start; }
+.tours-page .long-item .help-btn { margin-top: 0.45rem; }
+
+/* a selected team's own tour list */
+.cards h3 .count { font-family: var(--wca-font-body); font-size: 0.85rem; font-weight: 600; color: var(--wca-text-dim); margin-left: 0.4rem; }
+.team-tours { font-size: 0.88rem; }
+.team-tours td { vertical-align: top; }
+.tour-note { display: block; font-size: 0.8rem; color: var(--wca-text-dim); margin-top: 0.1rem; }
+.cut-row td { color: var(--wca-text-dim); }
+
+/* tabs, and the extra and cut series table */
+.tours-page .wca-tab-nav { display: flex; flex-wrap: wrap; }
+.tours-page .wca-tab-nav .nav-link { cursor: pointer; }
+.tours-page .series-ctl { display: flex; gap: 1rem; margin-bottom: .75rem; }
+.tours-page .series-table { min-width: 36rem; width: 100%; font-variant-numeric: tabular-nums; }
+.tours-page .series-table .num { text-align: right; }
+.tours-page .series-table tbody th { text-align: left; }
+.tours-page .series-table .net { font-weight: 700; font-size: 1.1rem; }
+.tours-page .series-table .neg { color: #A8461C; }
+.tours-page .series-table .tag { font-size: .8rem; font-weight: 700; color: #26617E; }
+.tours-page .series-table .tag.neg { color: #A8461C; }
+.tours-page .series-row td { background: rgba(0, 0, 0, .03); }
+.tours-page .series-table tbody th { border-bottom: 1px solid var(--wca-border); background: none; }
+.tours-page .wca-tab-nav { margin-bottom: 1.25rem; }
+.tours-page #panel-map > .wca-intro:first-child { margin-top: 0; }
+.tours-page .wca-section-title { border-left: 0; padding-left: 0; }

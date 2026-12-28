@@ -1,0 +1,2735 @@
+[
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "PAK",
+"guests": [
+"SL"
+],
+"start": "2022-05-24",
+"end": "",
+"matches": 6,
+"formats": "3 ODIs, 3 T20Is",
+"note": "",
+"source": "",
+"id": 1
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "IRE",
+"guests": [
+"SA"
+],
+"start": "2022-06-03",
+"end": "",
+"matches": 6,
+"formats": "3 ODIs, 3 T20Is",
+"note": "",
+"source": "",
+"id": 2
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "SL",
+"guests": [
+"IND"
+],
+"start": "2022-06-23",
+"end": "",
+"matches": 6,
+"formats": "3 ODIs, 3 T20Is",
+"note": "",
+"source": "",
+"id": 3
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "ENG",
+"guests": [
+"SA"
+],
+"start": "2022-06-27",
+"end": "",
+"matches": 1,
+"formats": "1 Test",
+"note": "",
+"source": "",
+"id": 4
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "ENG",
+"guests": [
+"SA"
+],
+"start": "2022-07-11",
+"end": "",
+"matches": 6,
+"formats": "3 ODIs, 3 T20Is",
+"note": "",
+"source": "",
+"id": 5
+},
+{
+"level": "Senior",
+"kind": "tri",
+"status": "ftp",
+"host": "IRE",
+"guests": [
+"AUS",
+"PAK"
+],
+"start": "2022-07-16",
+"end": "",
+"matches": 4,
+"formats": "4 T20Is",
+"note": "",
+"source": "",
+"id": 6
+},
+{
+"level": "Senior",
+"kind": "tournament",
+"status": "regional",
+"end": "",
+"note": "Commonwealth Games, Birmingham. Barbados also took part. England and New Zealand also played two warm-ups without status, not counted.",
+"source": "CricketArchive",
+"id": 162,
+"host": "ENG",
+"guests": [
+"AUS",
+"IND",
+"NZ",
+"PAK",
+"SA",
+"SL"
+],
+"start": "2022-07-29",
+"formats": "T20 tournament"
+},
+{
+"level": "U19",
+"kind": "bilateral",
+"status": "extra",
+"host": "USA",
+"guests": [
+"WI"
+],
+"start": "2022-08-08",
+"end": "",
+"matches": 5,
+"formats": "5 matches",
+"note": "",
+"source": "CricketArchive",
+"id": 7
+},
+{
+"level": "A",
+"kind": "bilateral",
+"status": "extra",
+"host": "SA",
+"guests": [
+"ZIM"
+],
+"start": "2022-08-28",
+"end": "",
+"matches": 5,
+"formats": "5 matches",
+"note": "",
+"source": "CricketArchive",
+"id": 8,
+"squad": "Emerging"
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "ENG",
+"guests": [
+"IND"
+],
+"start": "2022-09-10",
+"end": "",
+"matches": 6,
+"formats": "3 ODIs, 3 T20Is",
+"note": "",
+"source": "",
+"id": 9
+},
+{
+"level": "Senior",
+"kind": "tri",
+"status": "extra",
+"end": "",
+"note": "Quadrangular T20I series in Dubai with the UAE, Thailand and the USA.",
+"source": "CricketArchive",
+"id": 168,
+"host": "UAE",
+"guests": [
+"ZIM",
+"THA",
+"USA"
+],
+"start": "2022-09-10",
+"formats": "3 T20Is",
+"matches": 3
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "WI",
+"guests": [
+"NZ"
+],
+"start": "2022-09-19",
+"end": "",
+"matches": 8,
+"formats": "3 ODIs, 5 T20Is",
+"note": "",
+"source": "",
+"id": 10
+},
+{
+"level": "Senior",
+"kind": "tournament",
+"status": "regional",
+"end": "",
+"note": "Women's Asia Cup, Sylhet. One Bangladesh match (v UAE) abandoned without a ball bowled.",
+"source": "CricketArchive",
+"id": 163,
+"host": "BAN",
+"guests": [
+"IND",
+"PAK",
+"SL"
+],
+"start": "2022-10-01",
+"formats": "T20 tournament"
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "PAK",
+"guests": [
+"IRE"
+],
+"start": "2022-11-04",
+"end": "",
+"matches": 6,
+"formats": "3 ODIs, 3 T20Is",
+"note": "",
+"source": "",
+"id": 11
+},
+{
+"level": "U19",
+"kind": "tri",
+"status": "extra",
+"host": "IND",
+"guests": [
+"WI",
+"SL"
+],
+"start": "2022-11-14",
+"end": "",
+"matches": 5,
+"formats": "5 matches",
+"note": "Quadrangular with two India U19 sides.",
+"source": "CricketArchive",
+"id": 12
+},
+{
+"level": "U19",
+"kind": "bilateral",
+"status": "extra",
+"host": "IND",
+"guests": [
+"NZ"
+],
+"start": "2022-11-27",
+"end": "",
+"matches": 5,
+"formats": "5 matches",
+"note": "",
+"source": "CricketArchive",
+"id": 13
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "NZ",
+"guests": [
+"BAN"
+],
+"start": "2022-12-02",
+"end": "",
+"matches": 6,
+"formats": "3 ODIs, 3 T20Is",
+"note": "",
+"source": "",
+"id": 14
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "WI",
+"guests": [
+"ENG"
+],
+"start": "2022-12-04",
+"end": "",
+"matches": 8,
+"formats": "3 ODIs, 5 T20Is",
+"note": "",
+"source": "",
+"id": 15
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "IND",
+"guests": [
+"AUS"
+],
+"start": "2022-12-09",
+"end": "",
+"matches": 5,
+"formats": "5 T20Is",
+"note": "",
+"source": "",
+"id": 16
+},
+{
+"level": "U19",
+"kind": "bilateral",
+"status": "extra",
+"host": "SA",
+"guests": [
+"IND"
+],
+"start": "2022-12-27",
+"end": "",
+"matches": 6,
+"formats": "6 matches",
+"note": "Before the first U19 World Cup in South Africa. 2 of the 6 matches were abandoned without a ball bowled.",
+"source": "CricketArchive",
+"id": 17
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "AUS",
+"guests": [
+"PAK"
+],
+"start": "2023-01-16",
+"end": "",
+"matches": 6,
+"formats": "3 ODIs, 3 T20Is",
+"note": "3rd T20I abandoned without a ball bowled.",
+"source": "",
+"id": 18
+},
+{
+"level": "Senior",
+"kind": "tri",
+"status": "ftp",
+"host": "SA",
+"guests": [
+"IND",
+"WI"
+],
+"start": "2023-01-19",
+"end": "",
+"matches": 5,
+"formats": "5 T20Is",
+"note": "",
+"source": "",
+"id": 19
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "SL",
+"guests": [
+"BAN"
+],
+"start": "2023-04-29",
+"end": "",
+"matches": 6,
+"formats": "3 ODIs, 3 T20Is",
+"note": "Rain: the 1st ODI was a no result; two ODIs were abandoned without a ball bowled, and one of them was replayed.",
+"source": "",
+"id": 20
+},
+{
+"level": "A",
+"kind": "tournament",
+"status": "extra",
+"host": "HKG",
+"guests": [
+"PAK",
+"SL",
+"BAN",
+"IND"
+],
+"start": "2023-06-12",
+"end": "",
+"matches": 8,
+"formats": "8 matches",
+"note": "Emerging Asia Cup. Rain: several matches abandoned without a ball bowled, including the final.",
+"source": "CricketArchive",
+"id": 21
+},
+{
+"level": "A",
+"kind": "bilateral",
+"status": "extra",
+"host": "ENG",
+"guests": [
+"AUS"
+],
+"start": "2023-06-15",
+"end": "",
+"matches": 6,
+"formats": "6 matches",
+"note": "",
+"source": "CricketArchive",
+"id": 22
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "ENG",
+"guests": [
+"AUS"
+],
+"start": "2023-06-22",
+"end": "",
+"matches": 1,
+"formats": "1 Test",
+"note": "",
+"source": "",
+"id": 23
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "WI",
+"guests": [
+"IRE"
+],
+"start": "2023-06-26",
+"end": "",
+"matches": 6,
+"formats": "3 ODIs, 3 T20Is",
+"note": "",
+"source": "",
+"id": 24
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "SL",
+"guests": [
+"NZ"
+],
+"start": "2023-06-27",
+"end": "",
+"matches": 6,
+"formats": "3 ODIs, 3 T20Is",
+"note": "",
+"source": "",
+"id": 25
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "ENG",
+"guests": [
+"AUS"
+],
+"start": "2023-07-01",
+"end": "",
+"matches": 6,
+"formats": "3 ODIs, 3 T20Is",
+"note": "",
+"source": "",
+"id": 26
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "BAN",
+"guests": [
+"IND"
+],
+"start": "2023-07-09",
+"end": "",
+"matches": 6,
+"formats": "3 ODIs, 3 T20Is",
+"note": "",
+"source": "",
+"id": 27
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "IRE",
+"guests": [
+"AUS"
+],
+"start": "2023-07-25",
+"end": "",
+"matches": 3,
+"formats": "3 ODIs",
+"note": "1st ODI abandoned without a ball bowled.",
+"source": "",
+"id": 28
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "ENG",
+"guests": [
+"SL"
+],
+"start": "2023-08-31",
+"end": "",
+"matches": 6,
+"formats": "3 ODIs, 3 T20Is",
+"note": "",
+"source": "",
+"id": 29
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "PAK",
+"guests": [
+"SA"
+],
+"start": "2023-09-01",
+"end": "",
+"matches": 6,
+"formats": "3 ODIs, 3 T20Is",
+"note": "",
+"source": "",
+"id": 30
+},
+{
+"level": "Senior",
+"kind": "tournament",
+"status": "regional",
+"end": "",
+"note": "Asian Games, Hangzhou. Pakistan's and Bangladesh's quarter-finals were abandoned without a ball bowled.",
+"source": "CricketArchive",
+"id": 164,
+"host": "CHN",
+"guests": [
+"IND",
+"PAK",
+"SL",
+"BAN"
+],
+"start": "2023-09-19",
+"formats": "T20 tournament"
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "SA",
+"guests": [
+"NZ"
+],
+"start": "2023-09-24",
+"end": "",
+"matches": 6,
+"formats": "3 ODIs, 3 T20Is",
+"note": "Planned for Jan 2025 in FTP 2022-25; brought forward to Sep 2023 (ODIs were Women's Championship).",
+"source": "https://supersport.com/cricket/general/news/1855e360-72be-485b-906a-755d8c443cef/proteas-women-to-welcome-new-zealand-for-home-odi-and-t20i-series",
+"id": 31
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "AUS",
+"guests": [
+"WI"
+],
+"start": "2023-10-01",
+"end": "",
+"matches": 6,
+"formats": "3 ODIs, 3 T20Is",
+"note": "",
+"source": "",
+"id": 32
+},
+{
+"level": "A",
+"kind": "bilateral",
+"status": "extra",
+"host": "PAK",
+"guests": [
+"WI"
+],
+"start": "2023-10-24",
+"end": "",
+"matches": 3,
+"formats": "3 matches",
+"note": "",
+"source": "CricketArchive",
+"id": 33
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "BAN",
+"guests": [
+"PAK"
+],
+"start": "2023-10-25",
+"end": "",
+"matches": 6,
+"formats": "3 ODIs, 3 T20Is",
+"note": "",
+"source": "",
+"id": 34
+},
+{
+"level": "A",
+"kind": "tri",
+"status": "extra",
+"host": "PAK",
+"guests": [
+"WI",
+"THA"
+],
+"start": "2023-11-01",
+"end": "",
+"matches": 4,
+"formats": "4 matches",
+"note": "T20 tri-series, same trip as the bilateral.",
+"source": "CricketArchive",
+"id": 35
+},
+{
+"level": "A",
+"kind": "bilateral",
+"status": "extra",
+"host": "PAK",
+"guests": [
+"THA"
+],
+"start": "2023-11-08",
+"end": "",
+"matches": 2,
+"formats": "2 matches",
+"note": "Same trip as the tri-series.",
+"source": "CricketArchive",
+"sameTrip": true,
+"id": 36
+},
+{
+"level": "A",
+"kind": "bilateral",
+"status": "extra",
+"host": "ZIM",
+"guests": [
+"SA"
+],
+"start": "2023-11-19",
+"end": "",
+"matches": 6,
+"formats": "6 matches",
+"note": "",
+"source": "CricketArchive",
+"id": 37,
+"squad": "Emerging"
+},
+{
+"level": "A",
+"kind": "bilateral",
+"status": "extra",
+"host": "IND",
+"guests": [
+"ENG"
+],
+"start": "2023-11-29",
+"end": "",
+"matches": 3,
+"formats": "3 matches",
+"note": "",
+"source": "CricketArchive",
+"id": 38
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "SA",
+"guests": [
+"BAN"
+],
+"start": "2023-12-03",
+"end": "",
+"matches": 6,
+"formats": "3 ODIs, 3 T20Is",
+"note": "",
+"source": "",
+"id": 39
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "NZ",
+"guests": [
+"PAK"
+],
+"start": "2023-12-03",
+"end": "",
+"matches": 6,
+"formats": "3 ODIs, 3 T20Is",
+"note": "",
+"source": "",
+"id": 40
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "IND",
+"guests": [
+"ENG"
+],
+"start": "2023-12-06",
+"end": "",
+"matches": 3,
+"formats": "3 T20Is",
+"note": "",
+"source": "",
+"id": 41
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "IND",
+"guests": [
+"ENG"
+],
+"start": "2023-12-14",
+"end": "",
+"matches": 1,
+"formats": "1 Test",
+"note": "",
+"source": "",
+"id": 42
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "IND",
+"guests": [
+"AUS"
+],
+"start": "2023-12-21",
+"end": "",
+"matches": 1,
+"formats": "1 Test",
+"note": "",
+"source": "",
+"id": 43
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "IND",
+"guests": [
+"AUS"
+],
+"start": "2023-12-28",
+"end": "",
+"matches": 6,
+"formats": "3 ODIs, 3 T20Is",
+"note": "",
+"source": "",
+"id": 44
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "extra",
+"host": "ZIM",
+"guests": [
+"IRE"
+],
+"start": "2024-01-18",
+"end": "",
+"matches": 8,
+"formats": "3 ODIs, 5 T20Is",
+"note": "Zimbabwe not in FTP 2022-25 grid.",
+"source": "",
+"id": 46
+},
+{
+"level": "U19",
+"kind": "tri",
+"status": "extra",
+"host": "BAN",
+"guests": [
+"PAK",
+"SL"
+],
+"start": "2024-01-24",
+"end": "",
+"matches": 7,
+"formats": "7 matches",
+"note": "T20 tri-series at Cox's Bazar. Pakistan v Sri Lanka (25 Jan) was abandoned without a ball bowled.",
+"source": "CricketArchive",
+"id": 45
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "AUS",
+"guests": [
+"SA"
+],
+"start": "2024-01-27",
+"end": "",
+"matches": 6,
+"formats": "3 ODIs, 3 T20Is",
+"note": "",
+"source": "",
+"id": 47
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "AUS",
+"guests": [
+"SA"
+],
+"start": "2024-02-15",
+"end": "",
+"matches": 1,
+"formats": "1 Test",
+"note": "",
+"source": "",
+"id": 48
+},
+{
+"level": "A",
+"kind": "bilateral",
+"status": "extra",
+"host": "NZ",
+"guests": [
+"ENG"
+],
+"start": "2024-03-01",
+"end": "",
+"matches": 8,
+"formats": "8 matches",
+"note": "",
+"source": "CricketArchive",
+"id": 49
+},
+{
+"level": "A",
+"kind": "tournament",
+"status": "extra",
+"host": "GHA",
+"guests": [
+"SA"
+],
+"start": "2024-03-07",
+"end": "",
+"matches": 5,
+"formats": "5 matches",
+"note": "African Games, Accra. Lost the final to Zimbabwe's senior side in a Super Over.",
+"source": "CricketArchive",
+"id": 50,
+"squad": "Emerging"
+},
+{
+"level": "Senior",
+"kind": "tournament",
+"status": "regional",
+"host": "GHA",
+"guests": [
+"ZIM"
+],
+"start": "2024-03-07",
+"end": "2024-03-13",
+"matches": 5,
+"formats": "T20 tournament",
+"note": "African Games, Accra. Zimbabwe's national side won gold, beating South Africa Emerging in a Super Over in the final.",
+"source": "ESPNcricinfo",
+"id": 51
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "NZ",
+"guests": [
+"ENG"
+],
+"start": "2024-03-19",
+"end": "",
+"matches": 8,
+"formats": "3 ODIs, 5 T20Is",
+"note": "",
+"source": "",
+"id": 52
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "BAN",
+"guests": [
+"AUS"
+],
+"start": "2024-03-21",
+"end": "",
+"matches": 6,
+"formats": "3 ODIs, 3 T20Is",
+"note": "",
+"source": "",
+"id": 53
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "SA",
+"guests": [
+"SL"
+],
+"start": "2024-03-27",
+"end": "",
+"matches": 6,
+"formats": "3 ODIs, 3 T20Is",
+"note": "",
+"source": "",
+"id": 54
+},
+{
+"level": "U19",
+"kind": "tri",
+"status": "extra",
+"host": "SL",
+"guests": [
+"ENG",
+"AUS"
+],
+"start": "2024-03-28",
+"end": "",
+"matches": 9,
+"formats": "9 matches",
+"note": "T20 and one-day tri-series.",
+"source": "CricketArchive",
+"id": 55
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "PAK",
+"guests": [
+"WI"
+],
+"start": "2024-04-18",
+"end": "",
+"matches": 8,
+"formats": "3 ODIs, 5 T20Is",
+"note": "",
+"source": "",
+"id": 56
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "extra",
+"host": "BAN",
+"guests": [
+"IND"
+],
+"start": "2024-04-28",
+"end": "",
+"matches": 5,
+"formats": "5 T20Is",
+"note": "Preparation for 2024 T20 World Cup in Bangladesh.",
+"source": "https://www.icc-cricket.com/news/india-to-tour-bangladesh-for-a-five-match-t20i-series",
+"id": 57
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "ENG",
+"guests": [
+"PAK"
+],
+"start": "2024-05-11",
+"end": "",
+"matches": 6,
+"formats": "3 ODIs, 3 T20Is",
+"note": "",
+"source": "",
+"id": 58
+},
+{
+"level": "A",
+"kind": "tournament",
+"status": "extra",
+"host": "RWA",
+"guests": [
+"ZIM"
+],
+"start": "2024-05-30",
+"end": "",
+"matches": 8,
+"formats": "8 matches",
+"note": "Kwibuka T20 tournament.",
+"source": "CricketArchive",
+"id": 59
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "SL",
+"guests": [
+"WI"
+],
+"start": "2024-06-15",
+"end": "",
+"matches": 6,
+"formats": "3 ODIs, 3 T20Is",
+"note": "",
+"source": "",
+"id": 60
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "IND",
+"guests": [
+"SA"
+],
+"start": "2024-06-16",
+"end": "",
+"matches": 6,
+"formats": "3 ODIs, 3 T20Is",
+"note": "Postponed from 2023 because of the men's ODI World Cup in India and logistics.",
+"source": "https://www.espncricinfo.com/ci/content/story/1432037.html",
+"id": 61
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "ENG",
+"guests": [
+"NZ"
+],
+"start": "2024-06-26",
+"end": "",
+"matches": 8,
+"formats": "3 ODIs, 5 T20Is",
+"note": "",
+"source": "",
+"id": 62
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "extra",
+"host": "IND",
+"guests": [
+"SA"
+],
+"start": "2024-06-28",
+"end": "",
+"matches": 1,
+"formats": "1 Test",
+"note": "One-off Test added by BCCI to the planned white-ball tour. Same trip as the planned white-ball tour, so not counted as an extra trip.",
+"source": "https://indiatodayne.in/sport/story/multi-format-womens-series-india-to-host-south-africa-998236-2024-05-03",
+"sameTrip": true,
+"id": 63
+},
+{
+"level": "U19",
+"kind": "bilateral",
+"status": "extra",
+"host": "WI",
+"guests": [
+"USA"
+],
+"start": "2024-07-15",
+"end": "",
+"matches": 5,
+"formats": "5 matches",
+"note": "",
+"source": "CricketArchive",
+"id": 64
+},
+{
+"level": "Senior",
+"kind": "tournament",
+"status": "regional",
+"end": "",
+"note": "Women's T20 Asia Cup, Dambulla.",
+"source": "CricketArchive",
+"id": 165,
+"host": "SL",
+"guests": [
+"IND",
+"PAK",
+"BAN"
+],
+"start": "2024-07-19",
+"formats": "T20 tournament"
+},
+{
+"level": "A",
+"kind": "bilateral",
+"status": "extra",
+"host": "AUS",
+"guests": [
+"IND"
+],
+"start": "2024-08-07",
+"end": "",
+"matches": 7,
+"formats": "7 matches",
+"note": "",
+"source": "CricketArchive",
+"id": 65
+},
+{
+"level": "U19",
+"kind": "academy",
+"status": "extra",
+"host": "ENG",
+"guests": [
+"WI"
+],
+"start": "2024-08-10",
+"end": "",
+"matches": 6,
+"formats": "6 matches",
+"note": "West Indies U19 played regional academies and intra-squad sides, not England U19.",
+"source": "CricketArchive",
+"id": 66
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "IRE",
+"guests": [
+"SL"
+],
+"start": "2024-08-11",
+"end": "",
+"matches": 5,
+"formats": "3 ODIs, 2 T20Is",
+"note": "",
+"source": "",
+"id": 67
+},
+{
+"level": "Senior",
+"kind": "tri",
+"status": "extra",
+"end": "",
+"note": "T20I series in Windhoek with Namibia and the UAE.",
+"source": "CricketArchive",
+"id": 169,
+"host": "NAM",
+"guests": [
+"ZIM",
+"UAE"
+],
+"start": "2024-09-06",
+"formats": "6 T20Is",
+"matches": 6
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "IRE",
+"guests": [
+"ENG"
+],
+"start": "2024-09-07",
+"end": "",
+"matches": 5,
+"formats": "3 ODIs, 2 T20Is",
+"note": "",
+"source": "",
+"id": 68
+},
+{
+"level": "A",
+"kind": "bilateral",
+"status": "extra",
+"host": "SL",
+"guests": [
+"BAN"
+],
+"start": "2024-09-08",
+"end": "",
+"matches": 7,
+"formats": "7 matches",
+"note": "The first one-day match was abandoned without a ball bowled.",
+"source": "CricketArchive",
+"id": 71
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "extra",
+"host": "PAK",
+"guests": [
+"SA"
+],
+"start": "2024-09-16",
+"end": "",
+"matches": 3,
+"formats": "3 T20Is",
+"note": "Final preparation before 2024 T20 World Cup in UAE.",
+"source": "https://www.espncricinfo.com/ci/content/story/1448940.html",
+"id": 69
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "extra",
+"host": "AUS",
+"guests": [
+"NZ"
+],
+"start": "2024-09-19",
+"end": "",
+"matches": 3,
+"formats": "3 T20Is",
+"note": "Warm-up before 2024 T20 World Cup.",
+"source": "https://africa.espn.com/cricket/series/22115/scorecard/1426617/australia-women-vs-new-zealand-women-1st-t20i-australia-women-vs-new-zealand-women-2024-25",
+"id": 70
+},
+{
+"level": "U19",
+"kind": "bilateral",
+"status": "extra",
+"host": "SA",
+"guests": [
+"IRE"
+],
+"start": "2024-10-05",
+"end": "",
+"matches": 5,
+"formats": "5 matches",
+"note": "",
+"source": "CricketArchive",
+"id": 72
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "IND",
+"guests": [
+"NZ"
+],
+"start": "2024-10-24",
+"end": "",
+"matches": 3,
+"formats": "3 ODIs",
+"note": "Postponed indefinitely in 2023 (crowded Indian calendar); played Oct 2024 as ODIs only.",
+"source": "https://www.espncricinfo.com/ci/content/story/1454336.html",
+"id": 73
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "SA",
+"guests": [
+"ENG"
+],
+"start": "2024-11-24",
+"end": "",
+"matches": 6,
+"formats": "3 ODIs, 3 T20Is",
+"note": "",
+"source": "",
+"id": 74
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "BAN",
+"guests": [
+"IRE"
+],
+"start": "2024-11-27",
+"end": "",
+"matches": 6,
+"formats": "3 ODIs, 3 T20Is",
+"note": "",
+"source": "",
+"id": 75
+},
+{
+"level": "U19",
+"kind": "bilateral",
+"status": "extra",
+"host": "IND",
+"guests": [
+"SA"
+],
+"start": "2024-12-03",
+"end": "",
+"matches": 5,
+"formats": "5 matches",
+"note": "",
+"source": "CricketArchive",
+"id": 76
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "AUS",
+"guests": [
+"IND"
+],
+"start": "2024-12-05",
+"end": "",
+"matches": 3,
+"formats": "3 ODIs",
+"note": "",
+"source": "",
+"id": 77
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "SA",
+"guests": [
+"ENG"
+],
+"start": "2024-12-15",
+"end": "",
+"matches": 1,
+"formats": "1 Test",
+"note": "",
+"source": "",
+"id": 78
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "IND",
+"guests": [
+"WI"
+],
+"start": "2024-12-15",
+"end": "",
+"matches": 6,
+"formats": "3 ODIs, 3 T20Is",
+"note": "",
+"source": "",
+"id": 79
+},
+{
+"level": "U19",
+"kind": "tournament",
+"status": "extra",
+"host": "MAS",
+"guests": [
+"IND",
+"PAK",
+"BAN",
+"SL"
+],
+"start": "2024-12-15",
+"end": "",
+"formats": "T20 tournament",
+"note": "U19 Asia Cup, Kuala Lumpur.",
+"source": "CricketArchive",
+"id": 80
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "NZ",
+"guests": [
+"AUS"
+],
+"start": "2024-12-21",
+"end": "",
+"matches": 3,
+"formats": "3 ODIs",
+"note": "1st ODI abandoned without a ball bowled.",
+"source": "https://www.espncricinfo.com/ci/content/series/1443558.html",
+"id": 81
+},
+{
+"level": "U19",
+"kind": "bilateral",
+"status": "extra",
+"host": "SL",
+"guests": [
+"BAN"
+],
+"start": "2025-01-02",
+"end": "",
+"matches": 4,
+"formats": "4 matches",
+"note": "",
+"source": "CricketArchive",
+"id": 82
+},
+{
+"level": "U19",
+"kind": "bilateral",
+"status": "extra",
+"host": "SA",
+"guests": [
+"USA"
+],
+"start": "2025-01-06",
+"end": "",
+"matches": 3,
+"formats": "3 matches",
+"note": "",
+"source": "CricketArchive",
+"id": 83
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "IND",
+"guests": [
+"IRE"
+],
+"start": "2025-01-10",
+"end": "",
+"matches": 3,
+"formats": "3 ODIs",
+"note": "",
+"source": "",
+"id": 84
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "AUS",
+"guests": [
+"ENG"
+],
+"start": "2025-01-12",
+"end": "",
+"matches": 6,
+"formats": "3 ODIs, 3 T20Is",
+"note": "",
+"source": "",
+"id": 85
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "WI",
+"guests": [
+"BAN"
+],
+"start": "2025-01-19",
+"end": "",
+"matches": 6,
+"formats": "3 ODIs, 3 T20Is",
+"note": "",
+"source": "",
+"id": 86
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "AUS",
+"guests": [
+"ENG"
+],
+"start": "2025-01-30",
+"end": "",
+"matches": 1,
+"formats": "1 Test",
+"note": "",
+"source": "",
+"id": 87
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "NZ",
+"guests": [
+"SL"
+],
+"start": "2025-03-04",
+"end": "",
+"matches": 6,
+"formats": "3 ODIs, 3 T20Is",
+"note": "",
+"source": "",
+"id": 88
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "NZ",
+"guests": [
+"AUS"
+],
+"start": "2025-03-21",
+"end": "",
+"matches": 3,
+"formats": "3 T20Is",
+"note": "",
+"source": "",
+"id": 89
+},
+{
+"level": "A",
+"kind": "bilateral",
+"status": "extra",
+"host": "AUS",
+"guests": [
+"ENG"
+],
+"start": "2025-03-26",
+"end": "",
+"matches": 7,
+"formats": "7 matches",
+"note": "The 3rd T20 was abandoned without a ball bowled.",
+"source": "CricketArchive",
+"id": 90
+},
+{
+"level": "Senior",
+"kind": "tri",
+"status": "extra",
+"host": "SL",
+"guests": [
+"IND",
+"SA"
+],
+"start": "2025-04-27",
+"end": "",
+"matches": 5,
+"formats": "5 ODIs",
+"note": "Not in FTP; preparation for 2025 ODI World Cup.",
+"source": "https://www.espncricinfo.com/story/slug-1476178",
+"id": 91
+},
+{
+"level": "A",
+"kind": "bilateral",
+"status": "extra",
+"host": "BAN",
+"guests": [
+"SA"
+],
+"start": "2025-05-06",
+"end": "",
+"matches": 6,
+"formats": "6 matches",
+"note": "",
+"source": "CricketArchive",
+"id": 92,
+"squad": "Emerging"
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "ENG",
+"guests": [
+"WI"
+],
+"start": "2025-05-21",
+"end": "",
+"matches": 6,
+"formats": "3 ODIs, 3 T20Is",
+"note": "",
+"source": "",
+"id": 93
+},
+{
+"level": "A",
+"kind": "tournament",
+"status": "extra",
+"host": "RWA",
+"guests": [
+"ZIM"
+],
+"start": "2025-06-10",
+"end": "",
+"matches": 10,
+"formats": "10 matches",
+"note": "Kwibuka T20 tournament.",
+"source": "CricketArchive",
+"id": 94
+},
+{
+"level": "A",
+"kind": "bilateral",
+"status": "extra",
+"host": "ENG",
+"guests": [
+"NZ"
+],
+"start": "2025-06-10",
+"end": "",
+"matches": 6,
+"formats": "6 matches",
+"note": "",
+"source": "CricketArchive",
+"id": 95
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "WI",
+"guests": [
+"SA"
+],
+"start": "2025-06-11",
+"end": "",
+"matches": 6,
+"formats": "3 ODIs, 3 T20Is",
+"note": "",
+"source": "",
+"id": 96
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "ENG",
+"guests": [
+"IND"
+],
+"start": "2025-06-28",
+"end": "",
+"matches": 8,
+"formats": "3 ODIs, 5 T20Is",
+"note": "",
+"source": "",
+"id": 97
+},
+{
+"level": "A",
+"kind": "bilateral",
+"status": "extra",
+"host": "NAM",
+"guests": [
+"SA"
+],
+"start": "2025-07-02",
+"end": "",
+"matches": 7,
+"formats": "7 matches",
+"note": "Against the Namibia national side, before its T20 World Cup Africa qualifier. Missing from CricketArchive; from CSA reports.",
+"source": "CSA reports",
+"id": 98,
+"squad": "Emerging"
+},
+{
+"level": "U19",
+"kind": "bilateral",
+"status": "extra",
+"host": "WI",
+"guests": [
+"USA"
+],
+"start": "2025-07-10",
+"end": "",
+"matches": 5,
+"formats": "5 matches",
+"note": "",
+"source": "CricketArchive",
+"id": 99
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "IRE",
+"guests": [
+"ZIM"
+],
+"start": "2025-07-20",
+"end": "",
+"matches": 5,
+"formats": "2 ODIs, 3 T20Is",
+"note": "Played instead of the tri-series the FTP planned in Ireland.",
+"source": "",
+"id": 100
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "extra",
+"host": "IRE",
+"guests": [
+"PAK"
+],
+"start": "2025-08-06",
+"end": "",
+"matches": 3,
+"formats": "3 T20Is",
+"note": "Announced May 2025; Pakistan season opener before ODI World Cup, Ireland lead-in to T20 WC qualifier.",
+"source": "https://www.pcb.com.pk/press-release-detail/pakistan-women-s-team-to-tour-ireland.html",
+"id": 101
+},
+{
+"level": "A",
+"kind": "bilateral",
+"status": "extra",
+"host": "AUS",
+"guests": [
+"IND"
+],
+"start": "2025-08-07",
+"end": "",
+"matches": 7,
+"formats": "7 matches",
+"note": "",
+"source": "CricketArchive",
+"id": 102
+},
+{
+"level": "U19",
+"kind": "bilateral",
+"status": "extra",
+"host": "SL",
+"guests": [
+"AUS"
+],
+"start": "2025-09-05",
+"end": "",
+"matches": 6,
+"formats": "6 matches",
+"note": "",
+"source": "CricketArchive",
+"id": 103
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "IND",
+"guests": [
+"AUS"
+],
+"start": "2025-09-14",
+"end": "",
+"matches": 3,
+"formats": "3 ODIs",
+"note": "",
+"source": "",
+"id": 104
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "cut",
+"host": "ENG",
+"guests": [
+"NZ"
+],
+"start": "2025-09-15",
+"end": "",
+"matches": 3,
+"formats": "3 ODIs",
+"note": "Not played; no public explanation found (slot was just before the 2025 ODI World Cup).",
+"source": "",
+"id": 105
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "PAK",
+"guests": [
+"SA"
+],
+"start": "2025-09-16",
+"end": "",
+"matches": 3,
+"formats": "3 ODIs",
+"note": "",
+"source": "",
+"id": 106
+},
+{
+"level": "U19",
+"kind": "bilateral",
+"status": "extra",
+"host": "SL",
+"guests": [
+"MAS"
+],
+"start": "2025-11-10",
+"end": "",
+"matches": 4,
+"formats": "4 matches",
+"note": "",
+"source": "CricketArchive",
+"id": 107
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "SA",
+"guests": [
+"IRE"
+],
+"start": "2025-12-05",
+"end": "",
+"matches": 6,
+"formats": "3 ODIs, 3 T20Is",
+"note": "3rd T20I abandoned without a ball bowled.",
+"source": "",
+"id": 108
+},
+{
+"level": "U19",
+"kind": "bilateral",
+"status": "extra",
+"host": "BAN",
+"guests": [
+"PAK"
+],
+"start": "2025-12-05",
+"end": "",
+"matches": 5,
+"formats": "5 matches",
+"note": "",
+"source": "CricketArchive",
+"id": 109
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "cut",
+"host": "IND",
+"guests": [
+"BAN"
+],
+"start": "2025-12-15",
+"end": "",
+"matches": 6,
+"formats": "3 ODIs, 3 T20Is",
+"note": "Postponed by BCCI (Nov 2025) amid India-Bangladesh political tensions. Not rescheduled by December 2026.",
+"source": "https://www.espncricinfo.com/ci/content/story/1511707.html",
+"id": 110
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "extra",
+"host": "IND",
+"guests": [
+"SL"
+],
+"start": "2025-12-21",
+"end": "",
+"matches": 5,
+"formats": "5 T20Is",
+"note": "BCCI replacement for the postponed Bangladesh series; prep for 2026 T20 World Cup.",
+"source": "https://www.espncricinfo.com/ci/content/story/1513532.html",
+"id": 111
+},
+{
+"level": "U19",
+"kind": "tri",
+"status": "extra",
+"host": "SA",
+"guests": [
+"ZIM"
+],
+"start": "2026-01-10",
+"end": "",
+"matches": 4,
+"formats": "4 matches",
+"note": "Tri-series; the third side was a CSA Youth XI.",
+"source": "CricketArchive",
+"id": 112
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "SA",
+"guests": [
+"PAK"
+],
+"start": "2026-02-10",
+"end": "",
+"matches": 6,
+"formats": "3 ODIs, 3 T20Is",
+"note": "",
+"source": "",
+"id": 113
+},
+{
+"kind": "tournament",
+"status": "ftp",
+"end": "",
+"formats": "T20 tournament",
+"source": "CricketArchive",
+"id": 170,
+"level": "A",
+"host": "THA",
+"guests": [
+"IND",
+"PAK",
+"BAN",
+"SL"
+],
+"start": "2026-02-13",
+"note": "Women's Asia Cup Rising Stars, Bangkok."
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "AUS",
+"guests": [
+"IND"
+],
+"start": "2026-02-15",
+"end": "",
+"matches": 6,
+"formats": "3 ODIs, 3 T20Is",
+"note": "",
+"source": "",
+"id": 114
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "WI",
+"guests": [
+"SL"
+],
+"start": "2026-02-20",
+"end": "",
+"matches": 6,
+"formats": "3 ODIs, 3 T20Is",
+"note": "",
+"source": "",
+"id": 115
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "NZ",
+"guests": [
+"ZIM"
+],
+"start": "2026-02-25",
+"end": "",
+"matches": 6,
+"formats": "3 ODIs, 3 T20Is",
+"note": "",
+"source": "",
+"id": 116
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "AUS",
+"guests": [
+"IND"
+],
+"start": "2026-03-06",
+"end": "",
+"matches": 1,
+"formats": "1 Test",
+"note": "",
+"source": "",
+"id": 118
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "cut",
+"host": "WI",
+"guests": [
+"AUS"
+],
+"start": "2026-03-15",
+"end": "",
+"matches": 1,
+"formats": "1 Test",
+"note": "Cancelled weeks before by CWI to maximise white-ball readiness before the T20 World Cup.",
+"source": "https://www.wisden.com/cricket-news/why-england-women-cancelled-caribbean-test-ultimately-about-money",
+"id": 119
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "NZ",
+"guests": [
+"SA"
+],
+"start": "2026-03-15",
+"end": "",
+"matches": 8,
+"formats": "3 ODIs, 5 T20Is",
+"note": "",
+"source": "",
+"id": 120
+},
+{
+"level": "Senior",
+"kind": "camp",
+"status": "camp",
+"host": "SA",
+"guests": [
+"ENG"
+],
+"start": "2026-03-16",
+"end": "2026-03-26",
+"matches": 5,
+"formats": "5 intra-squad matches",
+"note": "England squad of about 30 played five matches against itself (Team Brittin v Team Heyhoe-Flint) at Centurion and Benoni. No opponent.",
+"source": "CricketArchive",
+"id": 121
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "WI",
+"guests": [
+"AUS"
+],
+"start": "2026-03-19",
+"end": "",
+"matches": 6,
+"formats": "3 ODIs, 3 T20Is",
+"note": "",
+"source": "",
+"id": 122
+},
+{
+"level": "U19",
+"kind": "tournament",
+"status": "extra",
+"host": "NGA",
+"guests": [
+"SA",
+"ZIM"
+],
+"start": "2026-03-21",
+"end": "2026-03-28",
+"matches": 6,
+"formats": "6 matches",
+"note": "NCF Women's T20I Invitational (Patricia Kambarami Cup), Lagos, with Nigeria, Rwanda and Ghana. South Africa U19 finished third.",
+"source": "CricketArchive",
+"id": 117
+},
+{
+"level": "U19",
+"kind": "tri",
+"status": "extra",
+"host": "AUS",
+"guests": [
+"ENG",
+"SL"
+],
+"start": "2026-04-02",
+"end": "",
+"matches": 10,
+"formats": "9 matches + 1 warm-up",
+"note": "Tri-series in Brisbane and Robina with Sri Lanka U19.",
+"source": "CricketArchive",
+"id": 123
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "extra",
+"host": "SA",
+"guests": [
+"IND"
+],
+"start": "2026-04-17",
+"end": "",
+"matches": 5,
+"formats": "5 T20Is",
+"note": "Final preparation before 2026 T20 World Cup in England.",
+"source": "https://www.espncricinfo.com/ci/content/story/1520250.html",
+"id": 124
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "BAN",
+"guests": [
+"SL"
+],
+"start": "2026-04-20",
+"end": "",
+"matches": 6,
+"formats": "3 ODIs, 3 T20Is",
+"note": "",
+"source": "",
+"id": 125
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "PAK",
+"guests": [
+"ZIM"
+],
+"start": "2026-05-04",
+"end": "",
+"matches": 6,
+"formats": "3 ODIs, 3 T20Is",
+"note": "",
+"source": "",
+"id": 126
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "ENG",
+"guests": [
+"NZ"
+],
+"start": "2026-05-10",
+"end": "",
+"matches": 6,
+"formats": "3 ODIs, 3 T20Is",
+"note": "The T20Is replaced the tri-series the FTP planned in England.",
+"source": "https://www.icc-cricket.com/news/england-unveil-blockbuster-schedule-for-summer-of-2026",
+"id": 127
+},
+{
+"level": "A",
+"kind": "bilateral",
+"status": "extra",
+"host": "SL",
+"guests": [
+"NZ"
+],
+"start": "2026-05-10",
+"end": "",
+"matches": 6,
+"formats": "6 matches",
+"note": "",
+"source": "CricketArchive",
+"id": 128
+},
+{
+"level": "Senior",
+"kind": "tri",
+"status": "ftp",
+"host": "IRE",
+"guests": [
+"PAK",
+"WI"
+],
+"start": "2026-05-28",
+"end": "2026-06-04",
+"matches": 6,
+"formats": "6 T20Is",
+"note": "Castle Avenue, Dublin. The FTP listed 4 T20Is; 6 were played.",
+"source": "CricketArchive",
+"id": 129
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "ENG",
+"guests": [
+"IND"
+],
+"start": "2026-05-28",
+"end": "",
+"matches": 3,
+"formats": "3 T20Is",
+"note": "Replaces India's place in the planned May 2026 England tri-series.",
+"source": "https://www.icc-cricket.com/news/england-unveil-blockbuster-schedule-for-summer-of-2026",
+"id": 130
+},
+{
+"level": "Senior",
+"kind": "tri",
+"status": "extra",
+"host": "SCO",
+"guests": [
+"BAN",
+"NED"
+],
+"start": "2026-05-30",
+"end": "",
+"matches": 4,
+"formats": "4 T20Is",
+"note": "Preparation for 2026 T20 World Cup in England.",
+"source": "https://www.icc-cricket.com/tournaments/womens-t20-worldcup-2026/news/scotland-tri-series-to-boost-women-s-t20wc-preparations",
+"id": 131
+},
+{
+"level": "A",
+"kind": "tournament",
+"status": "extra",
+"host": "RWA",
+"guests": [
+"ZIM"
+],
+"start": "2026-06-08",
+"end": "",
+"matches": 9,
+"formats": "9 matches",
+"note": "Kwibuka T20 tournament.",
+"source": "CricketArchive",
+"id": 132
+},
+{
+"level": "A",
+"kind": "bilateral",
+"status": "extra",
+"host": "ENG",
+"guests": [
+"IND"
+],
+"start": "2026-06-10",
+"end": "",
+"matches": 6,
+"formats": "6 matches",
+"note": "",
+"source": "CricketArchive",
+"id": 133
+},
+{
+"level": "U19",
+"kind": "bilateral",
+"status": "extra",
+"host": "IND",
+"guests": [
+"SL"
+],
+"start": "2026-06-15",
+"end": "",
+"matches": 6,
+"formats": "6 matches",
+"note": "",
+"source": "CricketArchive",
+"id": 134
+},
+{
+"level": "U19",
+"kind": "bilateral",
+"status": "extra",
+"host": "PAK",
+"guests": [
+"SA"
+],
+"start": "2026-07-05",
+"end": "",
+"matches": 5,
+"formats": "5 matches",
+"note": "",
+"source": "CricketArchive",
+"id": 135
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "ENG",
+"guests": [
+"IND"
+],
+"start": "2026-07-10",
+"end": "",
+"matches": 1,
+"formats": "1 Test",
+"note": "",
+"source": "",
+"id": 136
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "IRE",
+"guests": [
+"WI"
+],
+"start": "2026-07-10",
+"end": "",
+"matches": 3,
+"formats": "3 ODIs",
+"note": "",
+"source": "",
+"id": 137
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "SL",
+"guests": [
+"PAK"
+],
+"start": "2026-07-23",
+"end": "",
+"matches": 6,
+"formats": "3 ODIs, 3 T20Is",
+"note": "",
+"source": "",
+"id": 138
+},
+{
+"level": "A",
+"kind": "bilateral",
+"status": "extra",
+"host": "SA",
+"guests": [
+"BAN"
+],
+"start": "2026-07-29",
+"end": "",
+"matches": 6,
+"formats": "6 matches",
+"note": "One T20 (11 Aug) was abandoned without a ball bowled.",
+"source": "CricketArchive",
+"id": 139,
+"squad": "Emerging"
+},
+{
+"level": "A",
+"squad": "Emerging",
+"kind": "academy",
+"status": "extra",
+"host": "ENG",
+"guests": [
+"IRE"
+],
+"start": "2026-08-24",
+"end": "2026-08-28",
+"matches": 5,
+"formats": "5 scheduled matches (1 abandoned)",
+"note": "Emerging Ireland invited into the ECB Super 4s at Loughborough; played ECB pathway sides (Green, Black, Blue), not an England team.",
+"source": "Cricket Ireland; CricketEurope",
+"id": 140
+},
+{
+"level": "Senior",
+"kind": "tournament",
+"status": "regional",
+"end": "",
+"note": "Women's T20 Asia Cup, Dubai.",
+"source": "CricketArchive",
+"id": 166,
+"host": "UAE",
+"guests": [
+"IND",
+"PAK",
+"SL",
+"BAN"
+],
+"start": "2026-08-28",
+"formats": "T20 tournament"
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "ENG",
+"guests": [
+"IRE"
+],
+"start": "2026-09-01",
+"end": "",
+"matches": 3,
+"formats": "3 ODIs",
+"note": "",
+"source": "",
+"id": 141
+},
+{
+"level": "U19",
+"kind": "academy",
+"status": "extra",
+"host": "ENG",
+"guests": [
+"IRE"
+],
+"start": "2026-09-01",
+"end": "",
+"matches": 2,
+"formats": "2 matches",
+"note": "Ireland U19 played Yorkshire Academy, not England U19.",
+"source": "CricketArchive",
+"id": 142
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "cut",
+"host": "ENG",
+"guests": [
+"IRE"
+],
+"start": "2026-09-01",
+"end": "",
+"matches": 3,
+"formats": "3 T20Is",
+"note": "The FTP had 3 T20Is alongside the ODIs. The tour was announced in 2025 as three ODIs only; no reason was given for leaving out the T20Is.",
+"source": "https://cricketireland.ie/odi-series-versus-england-women-confirmed",
+"id": 161
+},
+{
+"level": "A",
+"kind": "bilateral",
+"status": "extra",
+"host": "IND",
+"guests": [
+"AUS"
+],
+"start": "2026-09-10",
+"end": "",
+"matches": 7,
+"formats": "7 matches",
+"note": "",
+"source": "CricketArchive",
+"id": 143
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "extra",
+"host": "ZIM",
+"guests": [
+"SA"
+],
+"start": "2026-09-11",
+"end": "",
+"matches": 5,
+"formats": "5 T20Is",
+"note": "First-ever SA women tour of Zimbabwe; development tour.",
+"source": "https://www.icc-cricket.com/news/zimbabwe-announce-dates-for-landmark-proteas-series-at-home",
+"id": 144
+},
+{
+"level": "Senior",
+"kind": "tournament",
+"status": "regional",
+"end": "",
+"note": "Asian Games, Aichi-Nagoya. Bangladesh's quarter-final was abandoned without a ball bowled.",
+"source": "CricketArchive",
+"id": 167,
+"host": "JPN",
+"guests": [
+"IND",
+"PAK",
+"SL",
+"BAN"
+],
+"start": "2026-09-17",
+"formats": "T20 tournament"
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "ZIM",
+"guests": [
+"WI"
+],
+"start": "2026-09-24",
+"end": "",
+"matches": 6,
+"formats": "3 ODIs, 3 T20Is",
+"note": "",
+"source": "",
+"id": 145
+},
+{
+"level": "U19",
+"kind": "tri",
+"status": "extra",
+"host": "PAK",
+"guests": [
+"SL",
+"BAN"
+],
+"start": "2026-10-05",
+"end": "",
+"matches": 10,
+"formats": "10 matches",
+"note": "",
+"source": "CricketArchive",
+"id": 146
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "AUS",
+"guests": [
+"BAN"
+],
+"start": "2026-10-09",
+"end": "",
+"matches": 3,
+"formats": "3 ODIs",
+"note": "ODIs played as planned.",
+"source": "https://africa.espn.com/cricket/story/_/id/49024872/australia-change-nz-bangladesh-home-series-due-women-champions-trophy",
+"id": 147
+},
+{
+"level": "U19",
+"kind": "bilateral",
+"status": "extra",
+"host": "NAM",
+"guests": [
+"IRE"
+],
+"start": "2026-10-10",
+"end": "",
+"matches": 4,
+"formats": "4 matches",
+"note": "",
+"source": "CricketArchive",
+"id": 148
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "cut",
+"host": "AUS",
+"guests": [
+"BAN"
+],
+"start": "2026-10-15",
+"end": "",
+"matches": 3,
+"formats": "3 T20Is",
+"note": "T20I leg scrapped because of the rescheduled 2027 Champions Trophy; ODIs kept.",
+"source": "https://africa.espn.com/cricket/story/_/id/49024872/australia-change-nz-bangladesh-home-series-due-women-champions-trophy",
+"id": 149
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "IND",
+"guests": [
+"ZIM"
+],
+"start": "2026-10-16",
+"end": "",
+"matches": 6,
+"formats": "3 ODIs, 3 T20Is",
+"note": "",
+"source": "",
+"id": 150
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "AUS",
+"guests": [
+"NZ"
+],
+"start": "2026-10-18",
+"end": "",
+"matches": 3,
+"formats": "3 T20Is",
+"note": "NZ's planned Feb-Mar 2027 T20Is moved forward into the dates of Bangladesh's scrapped T20Is (2027 Champions Trophy reschedule).",
+"source": "https://africa.espn.com/cricket/story/_/id/49024872/australia-change-nz-bangladesh-home-series-due-women-champions-trophy",
+"id": 151
+},
+{
+"level": "U19",
+"kind": "bilateral",
+"status": "extra",
+"host": "IND",
+"guests": [
+"ENG"
+],
+"start": "2026-11-05",
+"end": "",
+"matches": 5,
+"formats": "5 matches",
+"note": "",
+"source": "CricketArchive",
+"id": 152
+},
+{
+"level": "A",
+"kind": "bilateral",
+"status": "extra",
+"host": "IND",
+"guests": [
+"ENG"
+],
+"start": "2026-11-20",
+"end": "",
+"matches": 7,
+"formats": "7 matches",
+"note": "",
+"source": "CricketArchive",
+"id": 153
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"end": "",
+"note": "",
+"source": "CricketArchive",
+"id": 158,
+"host": "WI",
+"guests": [
+"PAK"
+],
+"start": "2026-12-08",
+"formats": "3 ODIs, 3 T20Is",
+"matches": 6
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"host": "SA",
+"guests": [
+"IND"
+],
+"start": "2026-12-09",
+"end": "",
+"matches": 7,
+"formats": "1 Test, 3 ODIs, 3 T20Is",
+"note": "Test 9–12 Dec, ODIs 16–22 Dec, T20Is 26–30 Dec (the T20Is were added in August 2026).",
+"source": "CricketArchive",
+"id": 154
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"end": "",
+"note": "",
+"source": "CricketArchive",
+"id": 160,
+"host": "NZ",
+"guests": [
+"BAN"
+],
+"start": "2026-12-10",
+"matches": 6,
+"formats": "3 ODIs, 3 T20Is"
+},
+{
+"kind": "tournament",
+"status": "ftp",
+"end": "",
+"formats": "T20 tournament",
+"source": "CricketArchive",
+"id": 171,
+"level": "U19",
+"host": "UAE",
+"guests": [
+"IND",
+"PAK",
+"BAN",
+"SL"
+],
+"start": "2026-12-11",
+"note": "U19 Asia Cup, Dubai."
+},
+{
+"level": "Senior",
+"kind": "bilateral",
+"status": "ftp",
+"end": "",
+"note": "",
+"source": "CricketArchive",
+"id": 159,
+"host": "SL",
+"guests": [
+"AUS"
+],
+"start": "2026-12-15",
+"matches": 3,
+"formats": "3 ODIs"
+}
+]
