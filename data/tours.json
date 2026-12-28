@@ -101,7 +101,7 @@
 "kind": "tournament",
 "status": "regional",
 "end": "",
-"note": "Commonwealth Games, Birmingham. Barbados also took part. England and New Zealand also played two warm-ups without status, not counted.",
+"note": "Commonwealth Games, Birmingham, also with Barbados. Warm-ups not counted.",
 "source": "CricketArchive",
 "id": 162,
 "host": "ENG",
@@ -170,7 +170,7 @@
 "kind": "tri",
 "status": "extra",
 "end": "",
-"note": "Quadrangular T20I series in Dubai with the UAE, Thailand and the USA.",
+"note": "In Dubai.",
 "source": "CricketArchive",
 "id": 168,
 "host": "UAE",
@@ -245,7 +245,7 @@
 "end": "",
 "matches": 5,
 "formats": "5 matches",
-"note": "Quadrangular with two India U19 sides.",
+"note": "Included two India U19 sides.",
 "source": "CricketArchive",
 "id": 12
 },
@@ -325,7 +325,7 @@
 "end": "",
 "matches": 6,
 "formats": "6 matches",
-"note": "Before the first U19 World Cup in South Africa. 2 of the 6 matches were abandoned without a ball bowled.",
+"note": "Before the first U19 World Cup.",
 "source": "CricketArchive",
 "id": 17
 },
@@ -636,7 +636,7 @@
 "end": "",
 "matches": 4,
 "formats": "4 matches",
-"note": "T20 tri-series, same trip as the bilateral.",
+"note": "Same visit as the other series.",
 "source": "CricketArchive",
 "id": 35
 },
@@ -652,7 +652,7 @@
 "end": "",
 "matches": 2,
 "formats": "2 matches",
-"note": "Same trip as the tri-series.",
+"note": "Same visit as the other series.",
 "source": "CricketArchive",
 "sameTrip": true,
 "id": 36
@@ -798,7 +798,7 @@
 "end": "",
 "matches": 8,
 "formats": "3 ODIs, 5 T20Is",
-"note": "Zimbabwe not in FTP 2022-25 grid.",
+"note": "Zimbabwe were not yet in the FTP.",
 "source": "",
 "id": 46
 },
@@ -879,7 +879,7 @@
 "end": "",
 "matches": 5,
 "formats": "5 matches",
-"note": "African Games, Accra. Lost the final to Zimbabwe's senior side in a Super Over.",
+"note": "African Games, Accra. Lost the final to Zimbabwe in a Super Over.",
 "source": "CricketArchive",
 "id": 50,
 "squad": "Emerging"
@@ -896,7 +896,7 @@
 "end": "2024-03-13",
 "matches": 5,
 "formats": "T20 tournament",
-"note": "African Games, Accra. Zimbabwe's national side won gold, beating South Africa Emerging in a Super Over in the final.",
+"note": "African Games, Accra. Zimbabwe won gold.",
 "source": "ESPNcricinfo",
 "id": 51
 },
@@ -961,7 +961,7 @@
 "end": "",
 "matches": 9,
 "formats": "9 matches",
-"note": "T20 and one-day tri-series.",
+"note": "T20 and one-day matches.",
 "source": "CricketArchive",
 "id": 55
 },
@@ -1089,7 +1089,7 @@
 "end": "",
 "matches": 1,
 "formats": "1 Test",
-"note": "One-off Test added by BCCI to the planned white-ball tour. Same trip as the planned white-ball tour, so not counted as an extra trip.",
+"note": "Test added by the BCCI to the white-ball tour.",
 "source": "https://indiatodayne.in/sport/story/multi-format-womens-series-india-to-host-south-africa-998236-2024-05-03",
 "sameTrip": true,
 "id": 63
@@ -1155,7 +1155,7 @@
 "end": "",
 "matches": 6,
 "formats": "6 matches",
-"note": "West Indies U19 played regional academies and intra-squad sides, not England U19.",
+"note": "Played regional academies and intra-squad matches, not England U19.",
 "source": "CricketArchive",
 "id": 66
 },
@@ -1284,7 +1284,7 @@
 "end": "",
 "matches": 3,
 "formats": "3 ODIs",
-"note": "Postponed indefinitely in 2023 (crowded Indian calendar); played Oct 2024 as ODIs only.",
+"note": "Postponed from 2023; played as ODIs only.",
 "source": "https://www.espncricinfo.com/ci/content/story/1454336.html",
 "id": 73
 },
@@ -1575,7 +1575,7 @@
 "end": "",
 "matches": 5,
 "formats": "5 ODIs",
-"note": "Not in FTP; preparation for 2025 ODI World Cup.",
+"note": "Preparation for the 2025 ODI World Cup.",
 "source": "https://www.espncricinfo.com/story/slug-1476178",
 "id": 91
 },
@@ -1688,7 +1688,7 @@
 "end": "",
 "matches": 7,
 "formats": "7 matches",
-"note": "Against the Namibia national side, before its T20 World Cup Africa qualifier. Missing from CricketArchive; from CSA reports.",
+"note": "Played Namibia’s national team. Source: CSA reports.",
 "source": "CSA reports",
 "id": 98,
 "squad": "Emerging"
@@ -1737,7 +1737,7 @@
 "end": "",
 "matches": 3,
 "formats": "3 T20Is",
-"note": "Announced May 2025; Pakistan season opener before ODI World Cup, Ireland lead-in to T20 WC qualifier.",
+"note": "Lead-in to Pakistan’s ODI World Cup and Ireland’s T20 World Cup qualifier.",
 "source": "https://www.pcb.com.pk/press-release-detail/pakistan-women-s-team-to-tour-ireland.html",
 "id": 101
 },
@@ -1801,7 +1801,7 @@
 "end": "",
 "matches": 3,
 "formats": "3 ODIs",
-"note": "Not played; no public explanation found (slot was just before the 2025 ODI World Cup).",
+"note": "No public explanation found. The slot was just before the 2025 ODI World Cup.",
 "source": "",
 "id": 105
 },
@@ -1881,7 +1881,7 @@
 "end": "",
 "matches": 6,
 "formats": "3 ODIs, 3 T20Is",
-"note": "Postponed by BCCI (Nov 2025) amid India-Bangladesh political tensions. Not rescheduled by December 2026.",
+"note": "Postponed by the BCCI amid political tensions; not rescheduled.",
 "source": "https://www.espncricinfo.com/ci/content/story/1511707.html",
 "id": 110
 },
@@ -1897,7 +1897,7 @@
 "end": "",
 "matches": 5,
 "formats": "5 T20Is",
-"note": "BCCI replacement for the postponed Bangladesh series; prep for 2026 T20 World Cup.",
+"note": "Replaced the postponed Bangladesh series.",
 "source": "https://www.espncricinfo.com/ci/content/story/1513532.html",
 "id": 111
 },
@@ -1913,7 +1913,7 @@
 "end": "",
 "matches": 4,
 "formats": "4 matches",
-"note": "Tri-series; the third side was a CSA Youth XI.",
+"note": "The third side was a CSA Youth XI.",
 "source": "CricketArchive",
 "id": 112
 },
@@ -2059,7 +2059,7 @@
 "end": "2026-03-26",
 "matches": 5,
 "formats": "5 intra-squad matches",
-"note": "England squad of about 30 played five matches against itself (Team Brittin v Team Heyhoe-Flint) at Centurion and Benoni. No opponent.",
+"note": "About 30 players, five matches (Team Brittin v Team Heyhoe-Flint), Centurion and Benoni.",
 "source": "CricketArchive",
 "id": 121
 },
@@ -2109,7 +2109,7 @@
 "end": "",
 "matches": 10,
 "formats": "9 matches + 1 warm-up",
-"note": "Tri-series in Brisbane and Robina with Sri Lanka U19.",
+"note": "Played in Brisbane and Robina.",
 "source": "CricketArchive",
 "id": 123
 },
@@ -2206,7 +2206,7 @@
 "end": "2026-06-04",
 "matches": 6,
 "formats": "6 T20Is",
-"note": "Castle Avenue, Dublin. The FTP listed 4 T20Is; 6 were played.",
+"note": "Six T20Is played in Dublin; the FTP listed four.",
 "source": "CricketArchive",
 "id": 129
 },
@@ -2385,7 +2385,7 @@
 "end": "2026-08-28",
 "matches": 5,
 "formats": "5 scheduled matches (1 abandoned)",
-"note": "Emerging Ireland invited into the ECB Super 4s at Loughborough; played ECB pathway sides (Green, Black, Blue), not an England team.",
+"note": "ECB Super 4s, Loughborough, against pathway sides.",
 "source": "Cricket Ireland; CricketEurope",
 "id": 140
 },
@@ -2435,7 +2435,7 @@
 "end": "",
 "matches": 2,
 "formats": "2 matches",
-"note": "Ireland U19 played Yorkshire Academy, not England U19.",
+"note": "Played Yorkshire Academy, not England U19.",
 "source": "CricketArchive",
 "id": 142
 },
@@ -2451,7 +2451,7 @@
 "end": "",
 "matches": 3,
 "formats": "3 T20Is",
-"note": "The FTP had 3 T20Is alongside the ODIs. The tour was announced in 2025 as three ODIs only; no reason was given for leaving out the T20Is.",
+"note": "T20Is in the FTP, but the tour was announced as ODIs only. No reason given.",
 "source": "https://cricketireland.ie/odi-series-versus-england-women-confirmed",
 "id": 161
 },
@@ -2550,7 +2550,7 @@
 "end": "",
 "matches": 3,
 "formats": "3 ODIs",
-"note": "ODIs played as planned.",
+"note": "",
 "source": "https://africa.espn.com/cricket/story/_/id/49024872/australia-change-nz-bangladesh-home-series-due-women-champions-trophy",
 "id": 147
 },
@@ -2582,7 +2582,7 @@
 "end": "",
 "matches": 3,
 "formats": "3 T20Is",
-"note": "T20I leg scrapped because of the rescheduled 2027 Champions Trophy; ODIs kept.",
+"note": "Dropped because the 2027 Champions Trophy was rescheduled.",
 "source": "https://africa.espn.com/cricket/story/_/id/49024872/australia-change-nz-bangladesh-home-series-due-women-champions-trophy",
 "id": 149
 },
@@ -2614,7 +2614,7 @@
 "end": "",
 "matches": 3,
 "formats": "3 T20Is",
-"note": "NZ's planned Feb-Mar 2027 T20Is moved forward into the dates of Bangladesh's scrapped T20Is (2027 Champions Trophy reschedule).",
+"note": "Moved from early 2027 into the dates of Bangladesh’s dropped T20Is.",
 "source": "https://africa.espn.com/cricket/story/_/id/49024872/australia-change-nz-bangladesh-home-series-due-women-champions-trophy",
 "id": 151
 },
@@ -2678,7 +2678,7 @@
 "end": "",
 "matches": 7,
 "formats": "1 Test, 3 ODIs, 3 T20Is",
-"note": "Test 9–12 Dec, ODIs 16–22 Dec, T20Is 26–30 Dec (the T20Is were added in August 2026).",
+"note": "",
 "source": "CricketArchive",
 "id": 154
 },

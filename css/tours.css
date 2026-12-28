@@ -199,3 +199,4 @@
 .tours-page .wca-tab-nav { margin-bottom: 1.25rem; }
 .tours-page #panel-map > .wca-intro:first-child { margin-top: 0; }
 .tours-page .wca-section-title { border-left: 0; padding-left: 0; }
+.tours-page .team-tours td:nth-child(3) { width: 60%; min-width: 16rem; }

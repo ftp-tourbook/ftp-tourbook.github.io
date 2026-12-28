@@ -319,7 +319,7 @@
     const others = t.guests.filter(g => g !== code);
     if (t.kind === 'camp') return `Internal camp in ${tname(t.host)}`;
     if (t.kind === 'tournament') return `Tournament in ${tname(t.host)}`;
-    if (t.kind === 'academy') return home ? `Hosted ${names(t.guests)}, who played academies or pathway sides` : `In ${tname(t.host)}, v academies or pathway sides`;
+    if (t.kind === 'academy') return home ? `${names(t.guests)} visit` : `In ${tname(t.host)}`;
     if (t.kind === 'tri') {
       const word = t.guests.length >= 3 ? 'quadrangular series' : 'tri-series';  // host plus guests
       return home ? `Home ${word} v ${names(t.guests)}` : `${word[0].toUpperCase() + word.slice(1)} in ${tname(t.host)}${others.length ? `, with ${names(others)}` : ''}`;
@@ -358,7 +358,7 @@
   function renderDetail() {
     const list = filtered();
     const el = $('#detail');
-    if (!state.a && !state.b) { el.innerHTML = `<h2 class="wca-h2">All FTP nations</h2><p class="wca-intro">Counts follow the filters above. Sort by any column, or pick a team.</p>${overview(list)}`; }
+    if (!state.a && !state.b) { el.innerHTML = `<h2 class="wca-h2">All FTP nations</h2><p class="wca-intro">Uses the filters above. Pick a team for details.</p>${overview(list)}`; }
     else {
       const parts = [];
       if (state.a) parts.push(card(state.a, list));
@@ -490,7 +490,7 @@
     const list = filtered();
     $('#viewTitle').textContent = state.a && state.b ? `${tname(state.a)} and ${tname(state.b)}` : state.a ? tname(state.a) : 'All teams';
     $('#viewSub').textContent = viewSubtitle();
-    $('#statStrip').innerHTML = state.a || state.b ? statTable(list) : `<p class="empty">${list.length} tours shown. Click a country to see its numbers.</p>`;
+    $('#statStrip').innerHTML = state.a || state.b ? statTable(list) : `<p class="empty">${list.length} tours. Pick a country to see its numbers.</p>`;
   }
 
   // ---------- link state ----------

@@ -25,7 +25,7 @@
   </div>
 
   <div id="panel-map" role="tabpanel" aria-labelledby="tab-map">
-  <p class="wca-intro">Every line is a tour, drawn from the visiting team to the host. To focus on a country, pick it on the map or in the Country menu. To compare two, shift-click a second country or choose it in the “vs” menu.</p>
+  <p class="wca-intro">Each line is a tour, pointing from visitor to host. Pick a country to see its tours, or two to compare them.</p>
   <noscript><p class="wca-intro"><b>The map needs JavaScript.</b> The full list of tours is in <a href="data/tours.csv">tours.csv</a>.</p></noscript>
 
   <div class="wca-filter-line" id="filters">
@@ -37,7 +37,7 @@
       </span>
     </span>
     <span class="wca-filter-line-sep" aria-hidden="true">|</span>
-    <span class="wca-filter-item"><span class="wca-filter-label" id="lbl-status">Senior cricket</span><button type="button" class="help-btn" aria-expanded="false" aria-controls="help-status" aria-label="What the senior cricket options means">?</button>
+    <span class="wca-filter-item"><span class="wca-filter-label" id="lbl-status">Senior series</span><button type="button" class="help-btn" aria-expanded="false" aria-controls="help-status" aria-label="What the senior series options mean">?</button>
       <span class="wca-seg" data-group="status" role="group" aria-labelledby="lbl-status">
         <button type="button" class="wca-seg-btn" data-val="ftp">In the FTP</button>
         <button type="button" class="wca-seg-btn" data-val="extra">Beyond the FTP</button>
@@ -68,12 +68,12 @@
 
   <div class="filter-help">
     <div class="help-text" id="help-status" hidden><button type="button" class="help-close" aria-label="Close">×</button><ul>
-        <li><b>Beyond the FTP:</b> series boards arranged on top of the FTP.</li>
-        <li><b>Regional events and games:</b> regional championships such as the Asia Cups, and multi-sport games such as the Commonwealth, Asian and African Games. A board chose to take part, so they count as trips, but not as beyond the FTP.</li>
+        <li><b>Beyond the FTP:</b> series arranged in addition to the FTP.</li>
+        <li><b>Regional events and games:</b> Asia Cups and multi-sport games. They count as trips, not as beyond the FTP.</li>
         <li><b>Cut:</b> series in the FTP or announced, then cancelled.</li>
         <li><b>Overseas camp:</b> a squad travelling abroad to play matches within itself, against no other team.</li>
       </ul><p>These only apply to senior cricket; the FTP doesn't cover A, Emerging or U19 tours. <a href="#method">More in How this was counted</a>.</p></div>
-    <div class="help-text" id="help-big3" hidden><button type="button" class="help-close" aria-label="Close">×</button><p>England, Australia and India play each other more often than anyone else. Untick this to hide series played only between these three, which shows everyone else's tours more clearly. A series that also includes another team stays on the map. <a href="#method">More in How this was counted</a>.</p></div>
+    <div class="help-text" id="help-big3" hidden><button type="button" class="help-close" aria-label="Close">×</button><p>These three play each other most. Untick to hide series only between them and see other tours more clearly. <a href="#method">More in How this was counted</a>.</p></div>
   </div>
 
   <figure class="wca-card share" id="share">
@@ -98,7 +98,7 @@
         <span class="lvl"><i aria-hidden="true" class="ln" style="--c:var(--lv-a)"></i>A or Emerging</span>
         <span class="lvl"><i aria-hidden="true" class="ln" style="--c:var(--lv-u19)"></i>U19</span>
         <span><i aria-hidden="true" class="ln dash"></i>Tri-series or tournament</span>
-        <span><i aria-hidden="true" class="ln dot"></i>Vs academies or ECB pathway sides / internal camp</span>
+        <span><i aria-hidden="true" class="ln dot"></i>Not against the host’s team, or internal camp</span>
         <span><i aria-hidden="true" class="ln cut"></i>Cut (not played)</span>
         <span>Arrow points to the host</span>
       </div>
@@ -129,13 +129,14 @@
   <section class="about" id="method">
     <h2 class="wca-h2">How this was counted</h2>
     <ul>
-      <li><b>Window:</b> series due to start between May 2022 (the first women's FTP) and 31 December 2026.</li>
-      <li><b>Matches</b> are those scheduled: a match abandoned without a ball bowled still counts, and the tour list notes it.</li>
-      <li><b>A and Emerging</b> sides are counted as one level. The tour list says which name each played under.</li>
-      <li><b>Moved or reshaped</b> FTP series still count as in the FTP. When only part of a series was dropped, such as a T20I leg, that part shows as a separate cut line.</li>
-      <li><b>Trips away</b> count each journey once: tours by the same side to the same host within 30 days, or marked as the same visit, are one trip. An overseas camp, where a squad travels to play only against itself, is shown on the map but isn't a tour, so it isn't counted. <b>Countries visited</b> counts different hosts. <b>Opponents</b> are teams actually played. At multi-team tournaments a team is linked only to the venue, on the map and in these counts, because not every team played every other.</li>
-      <li><b>ICC events</b> (World Cups, Champions Trophies and qualifiers, at any level) are not shown: teams qualify for them rather than choose them. Everything else a board chose to enter is: tours, invitational tournaments such as Kwibuka, regional championships such as the Asia Cups, and multi-sport games. Senior regional championships and games are a category of their own, and never count as beyond the FTP.</li>
-      <li><b>Known gaps:</b> CricketArchive misses some Associate tours. South Africa Emerging in Namibia (July 2025) and Emerging Ireland at the ECB Super 4s (August 2026) came from board reports.</li>
+      <li><b>Window:</b> Series due to start from May 2022, when the first women’s FTP began, to December 2026.</li>
+      <li><b>Matches:</b> Scheduled matches, including any abandoned without a ball bowled.</li>
+      <li><b>A and Emerging:</b> Counted as one level.</li>
+      <li><b>Moved or cut:</b> A moved or reshaped FTP series still counts as FTP. A dropped part shows as a separate cut line.</li>
+      <li><b>Trips:</b> Visits by one side to one host within 30 days count once. Internal camps are not counted.</li>
+      <li><b>Opponents:</b> Teams actually played. At tournaments, teams are linked to the venue only.</li>
+      <li><b>Not shown:</b> ICC events, because teams have to qualify for them.</li>
+      <li><b>Known gaps:</b> Some A, Emerging and U19 tours by smaller nations may be missing.</li>
       <li><b>Sources:</b> ICC women's FTPs 2022–25 and 2025–29, ESPNcricinfo, CricketArchive, board announcements. Data: <a href="data/tours.csv">tours.csv</a>. Map: Natural Earth.</li>
     </ul>
   </section>
