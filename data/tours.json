@@ -381,7 +381,7 @@
 {
 "level": "A",
 "kind": "tournament",
-"status": "extra",
+"status": "regional",
 "host": "HKG",
 "guests": [
 "PAK",
@@ -874,7 +874,7 @@
 {
 "level": "A",
 "kind": "tournament",
-"status": "extra",
+"status": "regional",
 "host": "GHA",
 "guests": [
 "SA"
@@ -1412,7 +1412,7 @@
 {
 "level": "U19",
 "kind": "tournament",
-"status": "extra",
+"status": "regional",
 "host": "MAS",
 "guests": [
 "IND",
@@ -1960,7 +1960,7 @@
 },
 {
 "kind": "tournament",
-"status": "ftp",
+"status": "regional",
 "end": "",
 "formats": "T20 tournament",
 "source": "CricketArchive",
@@ -2725,7 +2725,7 @@
 },
 {
 "kind": "tournament",
-"status": "ftp",
+"status": "regional",
 "end": "",
 "formats": "T20 tournament",
 "source": "CricketArchive",

@@ -32,7 +32,7 @@ Each tour in `data/tours.json` has these fields:
 |---|---|
 | `level` | `Senior`, `A` (A and Emerging sides) or `U19` |
 | `squad` | optional, `Emerging` for an Emerging side |
-| `status` | `ftp` (in the FTP), `extra` (beyond it), `regional` (regional championship or multi-sport games), `cut` (not played) or `camp` (overseas internal camp) |
+| `status` | `ftp` (in the FTP), `extra` (beyond it), `regional` (regional championship or multi-sport games, at any level), `cut` (not played) or `camp` (overseas internal camp) |
 | `kind` | `bilateral`, `tri`, `tournament`, `academy` (visitors played academies, not the host's team) or `camp` |
 | `host`, `guests` | team codes from `TEAMS` in `app.js` |
 | `start` | `YYYY-MM-DD` |

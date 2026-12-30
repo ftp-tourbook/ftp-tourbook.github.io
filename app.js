@@ -80,7 +80,7 @@
   const days = (a, b) => Math.abs((new Date(a) - new Date(b)) / 864e5);
 
   function filtered() {
-    return TOURS.filter(t => state.levels.has(t.level) && (t.level !== 'Senior' || state.statuses.has(t.status)) && year(t.start) >= state.from && year(t.start) <= state.to
+    return TOURS.filter(t => state.levels.has(t.level) && (t.status === 'regional' || t.level === 'Senior' ? state.statuses.has(t.status) : true) && year(t.start) >= state.from && year(t.start) <= state.to
       && (state.big3 || !onlyBig3(t)));
   }
 
@@ -461,10 +461,11 @@
     const lv = LEVELS.filter(l => state.levels.has(l));
     const parts = [lv.length === LEVELS.length ? 'All levels' : lv.map(l => LEVEL_LABEL[l]).join(' and ') || 'No levels'];
     if (state.levels.has('Senior')) {
-      const st = STATUSES.filter(k => state.statuses.has(k));
-      const names = { ftp: 'in the FTP', extra: 'beyond the FTP', regional: 'regional events', cut: 'cut', camp: 'overseas camp' };
-      if (st.join() !== 'ftp,extra,regional') parts.push('Senior: ' + (st.map(k => names[k]).join(', ') || 'none'));
+      const st = STATUSES.filter(k => k !== 'regional' && state.statuses.has(k));
+      const names = { ftp: 'in the FTP', extra: 'beyond the FTP', cut: 'cut', camp: 'overseas camp' };
+      if (st.join() !== 'ftp,extra') parts.push('Senior: ' + (st.map(k => names[k]).join(', ') || 'none'));
     }
+    if (!state.statuses.has('regional')) parts.push('Regional events and games left out');
     parts.push(state.from === state.to ? String(state.from) : state.from + '–' + state.to);
     if (!state.big3) parts.push('Tours only between England, Australia and India left out');
     return parts.join(' · ');
