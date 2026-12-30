@@ -62,7 +62,7 @@
 /* the invisible tap area: more specific than the .node.focus / .node.nonftp circle rules below */
 .tours-page .node circle.hit { fill: transparent; stroke: none; pointer-events: all; }
 .node.venue rect { fill: var(--wca-surface); stroke: var(--wca-text-dim); stroke-width: 1.2; }
-.node.nonftp circle { stroke: var(--wca-text-dim); stroke-dasharray: 3 2; }
+.node.nonftp circle { stroke: var(--wca-text-dim); stroke-dasharray: 3 2; cursor: default; }
 .node text { font: 700 10px var(--wca-font-body); fill: var(--wca-text); pointer-events: none; paint-order: stroke; stroke: var(--wca-surface); stroke-width: 3px; }
 .node.focus circle { fill: var(--team-a); stroke: var(--team-a); }
 .node.compare circle { fill: var(--team-b); stroke: var(--team-b); }

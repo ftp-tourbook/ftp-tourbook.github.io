@@ -35,6 +35,7 @@
     CHN: { name: 'China', ll: [120.2, 30.3], iso: ['156'], venue: true },
     JPN: { name: 'Japan', ll: [136.9, 35.1], iso: ['392'], venue: true }
   };
+  const pickable = k => !!(TEAMS[k] && TEAMS[k].ftp);
   const LEVELS = ['Senior', 'A', 'U19'];
   const LEVEL_LABEL = { Senior: 'Senior', A: 'A or Emerging', U19: 'U19' };
   // orange, navy, teal: far apart in hue and lightness, also with colour blindness, and each at least 3:1
@@ -243,7 +244,7 @@
     const sel = gNodes.selectAll('g.node').data(data, d => d);
     sel.exit().remove();
     const en = sel.enter().append('g').attr('class', 'node')
-      .attr('tabindex', 0).attr('role', 'button')
+      .attr('tabindex', 0).attr('role', d => pickable(d) ? 'button' : 'img')
       .on('click', (ev, d) => { ev.stopPropagation(); pick(d, ev.shiftKey); })
       .on('keydown', (ev, d) => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); pick(d, ev.shiftKey); } })
       .on('mousemove', (ev, d) => { nodeTip(d); place(ev); })
@@ -261,7 +262,7 @@
     en.merge(sel)
       .attr('transform', d => { const [x, y] = screen(d); return `translate(${x},${y})`; })
       .attr('aria-label', d => nodeLabel(d))
-      .attr('aria-pressed', d => String(d === state.a || d === state.b))
+      .attr('aria-pressed', d => pickable(d) ? String(d === state.a || d === state.b) : null)
       .classed('venue', d => !!TEAMS[d].venue)
       .classed('nonftp', d => !TEAMS[d].ftp && !TEAMS[d].venue)
       .classed('focus', d => d === state.a)
@@ -276,11 +277,12 @@
   }
 
   function nodeLabel(d) {
+    if (!pickable(d)) return tname(d);
     if (d === state.a) return `${tname(d)}, in focus. Press to clear.`;
     if (d === state.b) return `${tname(d)}, compared. Shift and press to clear.`;
     return `${tname(d)}. Press to focus${state.a ? ', or shift and press to compare' : ''}.`;
   }
-  function nodeTip(d) { tip.innerHTML = `<b>${esc(tname(d))}</b><br>Click to focus · shift-click to compare`; }
+  function nodeTip(d) { tip.innerHTML = `<b>${esc(tname(d))}</b>${pickable(d) ? '<br>Click to focus · shift-click to compare' : ''}`; }
   function place(ev) {
     const box = $('.mapbox').getBoundingClientRect();
     tip.style.opacity = 1;
@@ -520,8 +522,8 @@
     state.statuses = new Set((p.get('s') || '').split(',').filter(s => STATUSES.includes(s)));
     const [f, t] = (p.get('y') || '').split('-').map(Number);
     if (YEARS.includes(f) && YEARS.includes(t) && f <= t) { state.from = f; state.to = t; }
-    state.a = TEAMS[p.get('a')] ? p.get('a') : '';
-    state.b = TEAMS[p.get('b')] && p.get('b') !== state.a ? p.get('b') : '';
+    state.a = pickable(p.get('a')) ? p.get('a') : '';
+    state.b = pickable(p.get('b')) && p.get('b') !== state.a ? p.get('b') : '';
     state.big3 = p.get('x') !== '1';
   }
   function flash(msg) { const m = $('#actionMsg'); m.textContent = msg; clearTimeout(flash.t); flash.t = setTimeout(() => { m.textContent = ''; }, 3000); }
@@ -611,6 +613,7 @@
     $('#teamA').value = state.a; $('#teamB').value = state.b;
   }
   function pick(code, compare) {
+    if (!pickable(code)) return;
     if (compare && state.a && code !== state.a) state.b = state.b === code ? '' : code;
     else if (state.a === code) { state.a = state.b; state.b = ''; }
     else state.a = code;
@@ -619,7 +622,7 @@
 
   function initControls() {
     ['#yearFrom', '#yearTo'].forEach(id => { $(id).innerHTML = YEARS.map(y => `<option value="${y}">${y}</option>`).join(''); });
-    const codes = Object.keys(TEAMS).filter(k => !TEAMS[k].venue).sort((a, b) => tname(a).localeCompare(tname(b)));
+    const codes = Object.keys(TEAMS).filter(pickable).sort((a, b) => tname(a).localeCompare(tname(b)));
     const opts = '<option value="">None</option>' + codes.map(k => `<option value="${k}">${esc(tname(k))}</option>`).join('');
     $('#teamA').innerHTML = opts; $('#teamB').innerHTML = opts;
     const toggle = (set, v) => { set.has(v) ? set.delete(v) : set.add(v); syncControls(); update(); };
@@ -645,9 +648,9 @@
     // one step further out than the tight fit, so the land around the edges shows
     { const k = 0.8, [tx, ty] = projection.translate(); projection.scale(projection.scale() * k).translate([W / 2 + (tx - W / 2) * k, H / 2 + (ty - H / 2) * k]); }
     gLand.selectAll('path').data(land).join('path')
-      .attr('class', d => 'country' + (isoToTeam[d.id] && !TEAMS[isoToTeam[d.id]].venue ? ' team clickable' : ''))
+      .attr('class', d => 'country' + (pickable(isoToTeam[d.id]) ? ' team clickable' : ''))
       .attr('d', path)
-      .on('click', (ev, d) => { const k = isoToTeam[d.id]; if (k && !TEAMS[k].venue) pick(k, ev.shiftKey); });
+      .on('click', (ev, d) => { const k = isoToTeam[d.id]; if (k) pick(k, ev.shiftKey); });
     readHash();
     initControls();
     initActions();
