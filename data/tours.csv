@@ -32,7 +32,7 @@ id,level,squad,status,kind,host,guests,start,matches,formats,note,source
 28,Senior,,ftp,bilateral,IRE,AUS,2023-07-25,3,3 ODIs,1st ODI abandoned without a ball bowled.,
 29,Senior,,ftp,bilateral,ENG,SL,2023-08-31,6,"3 ODIs, 3 T20Is",,
 30,Senior,,ftp,bilateral,PAK,SA,2023-09-01,6,"3 ODIs, 3 T20Is",,
-164,Senior,,regional,tournament,CHN,IND + PAK + SL + BAN,2023-09-19,,T20 tournament,"Asian Games, Hangzhou. Pakistan's and Bangladesh's quarter-finals were abandoned without a ball bowled.",CricketArchive
+164,Senior,,regional,tournament,CHN,IND + PAK + SL + BAN + HKG + MAS + THA + INA + MGL,2023-09-19,,T20 tournament,"Asian Games, Hangzhou. Pakistan's and Bangladesh's quarter-finals were abandoned without a ball bowled.",CricketArchive
 31,Senior,,ftp,bilateral,SA,NZ,2023-09-24,6,"3 ODIs, 3 T20Is",Planned for Jan 2025 in FTP 2022-25; brought forward to Sep 2023 (ODIs were Women's Championship).,https://supersport.com/cricket/general/news/1855e360-72be-485b-906a-755d8c443cef/proteas-women-to-welcome-new-zealand-for-home-odi-and-t20i-series
 32,Senior,,ftp,bilateral,AUS,WI,2023-10-01,6,"3 ODIs, 3 T20Is",,
 33,A / Emerging,,,bilateral,PAK,WI,2023-10-24,3,3 matches,,CricketArchive
@@ -53,7 +53,8 @@ id,level,squad,status,kind,host,guests,start,matches,formats,note,source
 48,Senior,,ftp,bilateral,AUS,SA,2024-02-15,1,1 Test,,
 49,A / Emerging,,,bilateral,NZ,ENG,2024-03-01,8,8 matches,,CricketArchive
 50,A / Emerging,Emerging,,tournament,GHA,SA,2024-03-07,5,5 matches,"African Games, Accra. Lost the final to Zimbabwe in a Super Over.",CricketArchive
-51,Senior,,regional,tournament,GHA,ZIM,2024-03-07,5,T20 tournament,"African Games, Accra. Zimbabwe won gold.",ESPNcricinfo
+51,Senior,,regional,tournament,GHA,ZIM + NGA + UGA,2024-03-07,5,T20 tournament,"African Games, Accra. Zimbabwe won gold.",ESPNcricinfo
+172,Senior,,regional,tournament,GHA,NAM + TAN + KEN + RWA,2024-03-07,3,T20 tournament,"African Games, Accra. Zimbabwe won gold.",CricketArchive
 52,Senior,,ftp,bilateral,NZ,ENG,2024-03-19,8,"3 ODIs, 5 T20Is",,
 53,Senior,,ftp,bilateral,BAN,AUS,2024-03-21,6,"3 ODIs, 3 T20Is",,
 54,Senior,,ftp,bilateral,SA,SL,2024-03-27,6,"3 ODIs, 3 T20Is",,
@@ -119,6 +120,7 @@ id,level,squad,status,kind,host,guests,start,matches,formats,note,source
 112,U19,,,tri,SA,ZIM,2026-01-10,4,4 matches,The third side was a CSA Youth XI.,CricketArchive
 113,Senior,,ftp,bilateral,SA,PAK,2026-02-10,6,"3 ODIs, 3 T20Is",,
 170,A / Emerging,,,tournament,THA,IND + PAK + BAN + SL,2026-02-13,,T20 tournament,"Women's Asia Cup Rising Stars, Bangkok.",CricketArchive
+173,Senior,,regional,tournament,THA,MAS + NEP + UAE,2026-02-13,3,3 matches,"Asia Cup Rising Stars, Bangkok.",CricketArchive
 114,Senior,,ftp,bilateral,AUS,IND,2026-02-15,6,"3 ODIs, 3 T20Is",,
 115,Senior,,ftp,bilateral,WI,SL,2026-02-20,6,"3 ODIs, 3 T20Is",,
 116,Senior,,ftp,bilateral,NZ,ZIM,2026-02-25,6,"3 ODIs, 3 T20Is",,
@@ -127,6 +129,7 @@ id,level,squad,status,kind,host,guests,start,matches,formats,note,source
 120,Senior,,ftp,bilateral,NZ,SA,2026-03-15,8,"3 ODIs, 5 T20Is",,
 121,Senior,,camp,camp,SA,ENG,2026-03-16,5,5 intra-squad matches,"About 30 players, five matches (Team Brittin v Team Heyhoe-Flint), Centurion and Benoni.",CricketArchive
 122,Senior,,ftp,bilateral,WI,AUS,2026-03-19,6,"3 ODIs, 3 T20Is",,
+174,Senior,,extra,tournament,NGA,GHA + RWA,2026-03-20,,T20I tournament,"Nigeria Invitational, Lagos, with South Africa and Zimbabwe Under-19s.",CricketArchive
 117,U19,,,tournament,NGA,SA + ZIM,2026-03-21,6,6 matches,"NCF Women's T20I Invitational (Patricia Kambarami Cup), Lagos, with Nigeria, Rwanda and Ghana. South Africa U19 finished third.",CricketArchive
 123,U19,,,tri,AUS,ENG + SL,2026-04-02,10,9 matches + 1 warm-up,Played in Brisbane and Robina.,CricketArchive
 124,Senior,,extra,bilateral,SA,IND,2026-04-17,5,5 T20Is,Final preparation before 2026 T20 World Cup in England.,https://www.espncricinfo.com/ci/content/story/1520250.html

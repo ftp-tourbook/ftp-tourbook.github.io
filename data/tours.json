@@ -554,8 +554,12 @@
 "IND",
 "PAK",
 "SL",
-"BAN"
-],
+"BAN",
+"HKG",
+"MAS",
+"THA",
+"INA",
+"MGL"],
 "start": "2023-09-19",
 "formats": "T20 tournament"
 },
@@ -885,20 +889,41 @@
 "squad": "Emerging"
 },
 {
-"level": "Senior",
-"kind": "tournament",
-"status": "regional",
-"host": "GHA",
-"guests": [
-"ZIM"
-],
-"start": "2024-03-07",
-"end": "2024-03-13",
-"matches": 5,
-"formats": "T20 tournament",
-"note": "African Games, Accra. Zimbabwe won gold.",
-"source": "ESPNcricinfo",
-"id": 51
+ "level": "Senior",
+ "kind": "tournament",
+ "status": "regional",
+ "host": "GHA",
+ "guests": [
+  "ZIM",
+  "NGA",
+  "UGA"
+ ],
+ "start": "2024-03-07",
+ "end": "2024-03-13",
+ "matches": 5,
+ "formats": "T20 tournament",
+ "note": "African Games, Accra. Zimbabwe won gold.",
+ "source": "ESPNcricinfo",
+ "id": 51
+},
+{
+ "level": "Senior",
+ "kind": "tournament",
+ "status": "regional",
+ "host": "GHA",
+ "guests": [
+  "NAM",
+  "TAN",
+  "KEN",
+  "RWA"
+ ],
+ "start": "2024-03-07",
+ "end": "2024-03-13",
+ "matches": 3,
+ "formats": "T20 tournament",
+ "note": "African Games, Accra. Zimbabwe won gold.",
+ "source": "CricketArchive",
+ "id": 172
 },
 {
 "level": "Senior",
@@ -2731,5 +2756,7 @@
 "start": "2026-12-15",
 "matches": 3,
 "formats": "3 ODIs"
-}
+},
+{"kind": "tournament", "status": "regional", "end": "", "formats": "3 matches", "source": "CricketArchive", "id": 173, "level": "Senior", "host": "THA", "guests": ["MAS", "NEP", "UAE"], "start": "2026-02-13", "note": "Asia Cup Rising Stars, Bangkok.", "matches": 3},
+{"level": "Senior", "kind": "tournament", "status": "extra", "host": "NGA", "guests": ["GHA", "RWA"], "start": "2026-03-20", "end": "2026-03-28", "formats": "T20I tournament", "note": "Nigeria Invitational, Lagos, with South Africa and Zimbabwe Under-19s.", "source": "CricketArchive", "id": 174}
 ]
