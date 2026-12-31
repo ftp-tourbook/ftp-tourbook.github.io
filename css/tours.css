@@ -198,3 +198,36 @@
 .tours-page #panel-map > .wca-intro:first-child { margin-top: 0; }
 .tours-page .wca-section-title { border-left: 0; padding-left: 0; }
 .tours-page .team-tours td:nth-child(3) { width: 60%; min-width: 16rem; }
+
+/* phones */
+.filter-toggle, .swipe-hint { display: none; }
+@media (max-width: 767px) {
+    /* filters fold away, leaving the country picker and the map near the top */
+    .filter-toggle { display: block; width: 100%; min-height: 2.75rem; margin-bottom: 0.5rem; border: 1px solid var(--wca-border); border-radius: var(--wca-radius-sm);
+                     background: var(--wca-surface); color: var(--wca-text); font: 700 0.95rem var(--wca-font-body); cursor: pointer; }
+    .filter-toggle::after { content: " ▾"; }
+    .filter-toggle[aria-expanded="true"]::after { content: " ▴"; }
+    .tours-page .wca-filter-line { line-height: 1.4; }
+    .tours-page .wca-filter-line:not(.open) > :not(.country-item) { display: none; }
+    .tours-page .wca-filter-line > .wca-filter-item { display: flex; flex: 1 1 100%; margin: 0 0 0.5rem; }
+    .tours-page .wca-filter-item .wca-seg { display: grid; grid-template-columns: 1fr 1fr; flex: 1 1 100%; gap: 0 0.75rem; }
+    .tours-page .long-item .wca-seg { display: flex; flex: 1; }
+    .tours-page .wca-seg-btn { white-space: normal; text-align: left; }
+    .tours-page .wca-filter-line > .country-item { flex-wrap: nowrap; gap: 0.4rem; }
+    .tours-page .country-item select { flex: 1 1 0; min-width: 0; min-height: 2.5rem; }
+
+    /* a map big enough to read, swiped sideways, with the zoom buttons underneath */
+    .share { padding: 0.75rem 0.5rem; }
+    .mapscroll { overflow-x: auto; }
+    #map { width: 44rem; }
+    .node text { font-size: 13px; }
+    .node circle:not(.hit) { r: 7.5px; }
+    .zoombtns { position: static; flex-direction: row; justify-content: flex-end; padding: 0.35rem; border-top: 1px solid var(--wca-border); }
+    .swipe-hint { display: block; margin: 0.35rem 0 0; font-size: 0.8rem; color: var(--wca-text-dim); }
+
+    /* team table: names stay put while the numbers scroll */
+    #detail .wca-plain-table th, #detail .wca-plain-table td { padding-left: 0.5rem; padding-right: 0.5rem; }
+    #detail .wca-plain-table th:first-child, #detail .wca-plain-table td:first-child { position: sticky; left: 0; background: var(--wca-surface); }
+    .sortbtn { white-space: normal; }
+    #detail .wca-plain-table th { white-space: normal; vertical-align: bottom; }
+}

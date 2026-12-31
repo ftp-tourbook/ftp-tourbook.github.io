@@ -301,6 +301,13 @@
   }
   function hideTip() { tip.style.opacity = 0; }
 
+  // on phones the map is wider than the screen: keep a team, or Europe to Asia, in the middle
+  function centreMap(code) {
+    const box = $('.mapscroll');
+    const x = code ? screen(code)[0] : projection([45, 0])[0];
+    box.scrollLeft = x / W * box.scrollWidth - box.clientWidth / 2;
+  }
+
   function redrawMap() { drawArcs(); drawNodes(); drawLand(); drawLegend(); }
 
   // on touchscreens one finger scrolls the page and two fingers move or zoom the map
@@ -586,7 +593,11 @@
     document.querySelectorAll('[data-group="big3"] .wca-seg-btn').forEach(b => b.onclick = () => { state.big3 = !state.big3; syncControls(); update(); });
     $('#yearFrom').onchange = e => { state.from = +e.target.value; if (state.to < state.from) state.to = state.from; syncControls(); update(); };
     $('#yearTo').onchange = e => { state.to = +e.target.value; if (state.from > state.to) state.from = state.to; syncControls(); update(); };
-    $('#teamA').onchange = e => { state.a = e.target.value; if (state.b === state.a) state.b = ''; syncControls(); update(); };
+    $('#teamA').onchange = e => { state.a = e.target.value; if (state.b === state.a) state.b = ''; syncControls(); update(); centreMap(state.a); };
+    $('#filterToggle').onclick = () => {
+      const open = $('#filters').classList.toggle('open');
+      $('#filterToggle').setAttribute('aria-expanded', String(open));
+    };
     $('#teamB').onchange = e => { state.b = e.target.value === state.a ? '' : e.target.value; syncControls(); update(); };
   }
 
@@ -612,6 +623,7 @@
     initTabs();
     syncControls();
     update();
+    centreMap(state.a);
   }).catch(err => {
     $('#detail').innerHTML = `<p class="empty">The map could not load (${esc(err.message)}). If you opened this file directly, serve it from GitHub Pages or a local web server instead.</p>`;
   });

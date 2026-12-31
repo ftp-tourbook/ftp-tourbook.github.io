@@ -28,6 +28,7 @@
   <p class="wca-intro">Each line is a tour, pointing from visitor to host. Pick a country to see its tours, or two to compare them.</p>
   <noscript><p class="wca-intro"><b>The map needs JavaScript.</b> The full list of tours is in <a href="data/tours.csv">tours.csv</a>.</p></noscript>
 
+  <button type="button" class="filter-toggle" id="filterToggle" aria-expanded="false" aria-controls="filters">Filters</button>
   <div class="wca-filter-line" id="filters">
     <span class="wca-filter-item"><span class="wca-filter-label" id="lbl-level">Level</span>
       <span class="wca-seg" data-group="level" role="group" aria-labelledby="lbl-level">
@@ -64,7 +65,7 @@
       <select id="yearTo" class="wca-inline-select" aria-label="To year"></select>
     </span>
     <span class="wca-filter-line-sep" aria-hidden="true">|</span>
-    <span class="wca-filter-item"><span class="wca-filter-label">Country</span>
+    <span class="wca-filter-item country-item"><span class="wca-filter-label">Country</span>
       <select id="teamA" class="wca-inline-select" aria-label="Focus on"></select>
       <span class="wca-filter-line-op">vs</span>
       <select id="teamB" class="wca-inline-select" aria-label="Compare with"></select>
@@ -78,7 +79,7 @@
         <li><b>Cut:</b> series in the FTP or announced, then cancelled.</li>
         <li><b>Overseas camp:</b> a squad travelling abroad to play matches within itself, against no other team.</li>
       </ul><p>The other options only apply to senior cricket; the FTP doesn't cover A, Emerging or U19 tours. <a href="#method">More in How this was counted</a>.</p></div>
-    <div class="help-text" id="help-big3" hidden><button type="button" class="help-close" aria-label="Close">×</button><p>Below senior level, these three mostly play each other. Untick to hide series only between them and see other tours more clearly. <a href="#method">More in How this was counted</a>.</p></div>
+    <div class="help-text" id="help-big3" hidden><button type="button" class="help-close" aria-label="Close">×</button><p>These three play each other most. Untick to hide series only between them and see other tours more clearly. <a href="#method">More in How this was counted</a>.</p></div>
   </div>
 
   <figure class="wca-card share" id="share">
@@ -87,7 +88,7 @@
       <p id="viewSub" class="share-sub"></p>
     </div>
     <div class="mapbox">
-      <svg id="map" role="group" aria-label="World map of tours. Each FTP nation marker is a button that focuses on that team. Every tour is also listed in the table below the map."></svg>
+      <div class="mapscroll"><svg id="map" role="group" aria-label="World map of tours. Each FTP nation marker is a button that focuses on that team. Every tour is also listed in the table below the map."></svg></div>
       <div class="tip" id="tip" aria-hidden="true"></div>
       <div class="zoombtns">
         <button type="button" id="zoomIn" aria-label="Zoom in">+</button>
@@ -98,6 +99,7 @@
     <div class="strip" id="statStrip"></div>
     <div class="keys">
       <div class="teamlegend" id="teamLegend" hidden></div>
+      <p class="swipe-hint">Swipe to see the rest of the map.</p>
       <div class="legend">
         <span class="lvl"><i aria-hidden="true" class="ln" style="--c:var(--lv-senior)"></i>Senior</span>
         <span class="lvl"><i aria-hidden="true" class="ln" style="--c:var(--lv-a)"></i>A or Emerging</span>
