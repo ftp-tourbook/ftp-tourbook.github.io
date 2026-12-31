@@ -351,16 +351,16 @@
     </article>`;
   }
 
-  const SORTS = { team: r => tname(r.k), away: r => r.s.away, hosted: r => r.s.hosted, visited: r => r.s.visited, opp: r => Object.keys(r.s.opp).length };
+  const SORTS = { team: r => tname(r.k), total: r => r.s.away + r.s.hosted, away: r => r.s.away, hosted: r => r.s.hosted, visited: r => r.s.visited, opp: r => Object.keys(r.s.opp).length };
   let sortKey = 'team', sortDir = 1;
   function overview(list) {
     const f = SORTS[sortKey];
     const rows = Object.keys(TEAMS).filter(k => TEAMS[k].ftp).map(k => ({ k, s: statsFor(k, list) }))
       .sort((x, y) => { const a = f(x), b = f(y); return (a < b ? -1 : a > b ? 1 : tname(x.k).localeCompare(tname(y.k))) * sortDir; });
     const th = (key, label, num) => `<th scope="col"${num ? ' class="num"' : ''} aria-sort="${sortKey === key ? (sortDir > 0 ? 'ascending' : 'descending') : 'none'}"><button type="button" class="sortbtn${sortKey === key ? ' on' : ''}" data-sort="${key}">${label}${sortKey === key ? (sortDir > 0 ? ' ▲' : ' ▼') : ''}</button></th>`;
-    return `<div class="wca-table-container tablebox"><table class="wca-plain-table"><thead><tr>${th('team', 'Team')}${th('away', 'Trips away', 1)}${th('hosted', 'Tours hosted', 1)}${th('visited', 'Countries visited', 1)}${th('opp', 'Opponents', 1)}</tr></thead>
+    return `<div class="wca-table-container tablebox"><table class="wca-plain-table"><thead><tr>${th('team', 'Team')}${th('total', 'Total tours', 1)}${th('away', 'Trips away', 1)}${th('hosted', 'Tours hosted', 1)}${th('visited', 'Countries visited', 1)}${th('opp', 'Opponents', 1)}</tr></thead>
       <tbody>${rows.map(r => `<tr><td><button type="button" class="teambtn" data-team="${r.k}">${esc(tname(r.k))}</button></td>
-        <td class="num">${r.s.away}</td><td class="num">${r.s.hosted}</td><td class="num">${r.s.visited}</td><td class="num">${Object.keys(r.s.opp).length}</td></tr>`).join('')}</tbody></table></div>`;
+        <td class="num">${r.s.away + r.s.hosted}</td><td class="num">${r.s.away}</td><td class="num">${r.s.hosted}</td><td class="num">${r.s.visited}</td><td class="num">${Object.keys(r.s.opp).length}</td></tr>`).join('')}</tbody></table></div>`;
   }
 
   function renderDetail() {
