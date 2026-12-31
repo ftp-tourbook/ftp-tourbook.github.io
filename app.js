@@ -322,9 +322,12 @@
   svg.call(zoom);
   svg.on('click.tip', hideTip);  // a tap on empty map closes a tour's details
   const zt = () => svg.transition().duration(reduceMotion ? 0 : 250);
-  $('#zoomIn').onclick = () => zt().call(zoom.scaleBy, 1.6);
-  $('#zoomOut').onclick = () => zt().call(zoom.scaleBy, 1 / 1.6);
-  $('#zoomReset').onclick = () => zt().call(zoom.transform, d3.zoomIdentity);
+  // on phones, one step out from the starting view fits the whole world on screen
+  const phone = window.matchMedia('(max-width: 767px)');
+  const fitWorld = on => { $('.mapbox').classList.toggle('fit', on); if (!on) centreMap(state.a); };
+  $('#zoomIn').onclick = () => { if ($('.mapbox').classList.contains('fit')) fitWorld(false); else zt().call(zoom.scaleBy, 1.6); };
+  $('#zoomOut').onclick = () => { if (phone.matches && transform.k <= 1.001) fitWorld(true); else zt().call(zoom.scaleBy, 1 / 1.6); };
+  $('#zoomReset').onclick = () => { fitWorld(false); zt().call(zoom.transform, d3.zoomIdentity); };
 
   // ---------- panels ----------
   // one line describing a tour from this team's side: where it went, or who came
