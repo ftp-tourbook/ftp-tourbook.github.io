@@ -111,8 +111,6 @@
 .legend .lvl[hidden] { display: none; }
 .share-foot { margin-top: 0.75rem; padding-top: 0.6rem; border-top: 1px solid var(--wca-border); font-size: 0.78rem; color: var(--wca-text-dim); }
 
-.tours-actions { display: flex; align-items: center; gap: 1.25rem; margin: 0.9rem 0 0; }
-.tours-actions .wca-show-all { margin-top: 0; }
 .msg { font-size: 0.85rem; color: var(--wca-text-dim); }
 
 /* below the frame */

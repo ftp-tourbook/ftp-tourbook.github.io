@@ -526,51 +526,6 @@
     state.b = pickable(p.get('b')) && p.get('b') !== state.a ? p.get('b') : '';
     state.big3 = p.get('x') !== '1';
   }
-  function flash(msg) { const m = $('#actionMsg'); m.textContent = msg; clearTimeout(flash.t); flash.t = setTimeout(() => { m.textContent = ''; }, 3000); }
-  function initActions() {
-    $('#copyLink').onclick = () => {
-      const url = location.href;
-      (navigator.clipboard ? navigator.clipboard.writeText(url) : Promise.reject()).then(() => flash('Link copied'), () => flash('Copy the address bar to share this view'));
-    };
-    $('#saveImg').onclick = () => {
-      flash('Saving…');
-      loadImageLib().then(saveImage, () => flash('Image saving could not load'));
-    };
-    function saveImage() {
-      const node = $('#share');
-      // the image library ignores CSS classes inside the SVG, so copy computed styles inline for the export
-      const PROPS = ['fill', 'stroke', 'stroke-width', 'stroke-dasharray', 'opacity', 'font-family', 'font-size', 'font-weight', 'paint-order', 'stroke-linecap'];
-      const saved = [];
-      document.querySelectorAll('#map *').forEach(el => {
-        const cs = getComputedStyle(el);
-        saved.push([el, el.getAttribute('style')]);
-        el.setAttribute('style', (el.getAttribute('style') || '') + ';' + PROPS.map(p => `${p}:${cs.getPropertyValue(p)}`).join(';'));
-      });
-      const restore = () => saved.forEach(([el, st]) => st === null ? el.removeAttribute('style') : el.setAttribute('style', st));
-      const opts = { pixelRatio: 2, backgroundColor: '#FBF8F0', filter: n => !(n.classList && (n.classList.contains('zoombtns') || n.classList.contains('tip'))) };
-      htmlToImage.toPng(node, opts).catch(() => htmlToImage.toPng(node, Object.assign({ skipFonts: true }, opts))).then(url => {
-        const a = document.createElement('a');
-        a.href = url; a.download = ($('#viewTitle').textContent.replace(/[^A-Za-z0-9 ]/g, '').trim().replace(/ +/g, '-') || 'tours') + '.png';
-        document.body.appendChild(a); a.click(); a.remove(); flash('Image saved');
-      }).catch(() => flash('Could not save the image')).finally(restore);
-    }
-  }
-  // the image library is only needed for Save image, so it loads on the first click
-  let imageLib = null;
-  function loadImageLib() {
-    if (window.htmlToImage) return Promise.resolve();
-    if (!imageLib) imageLib = new Promise((resolve, reject) => {
-      const s = document.createElement('script');
-      s.src = 'https://cdn.jsdelivr.net/npm/html-to-image@1.11.13/dist/html-to-image.js';
-      s.integrity = 'sha384-Tha/42qsYmpYmQ07pX+nJzkKumO0BzKJxK/uzVc7xyBQxVCUgQBhQIG8L7vXK+9C';
-      s.crossOrigin = 'anonymous';
-      s.onload = resolve;
-      s.onerror = () => { imageLib = null; s.remove(); reject(); };
-      document.head.appendChild(s);
-    });
-    return imageLib;
-  }
-
   // one short spoken summary per change, instead of re-reading the panels
   function announce() {
     clearTimeout(announce.t);
@@ -653,7 +608,6 @@
       .on('click', (ev, d) => { const k = isoToTeam[d.id]; if (k) pick(k, ev.shiftKey); });
     readHash();
     initControls();
-    initActions();
     initHelp();
     initTabs();
     syncControls();

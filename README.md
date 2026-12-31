@@ -11,7 +11,7 @@ It's a static site with no build step.
 
 ## Sharing
 
-The address bar keeps the current filters, so a copied link opens the same view. **Save image** downloads the framed map with its title, numbers and key as a PNG.
+The address bar keeps the current filters, so a copied link opens the same view.
 
 ## Files
 
@@ -22,7 +22,7 @@ The address bar keeps the current filters, so a copied link opens the same view.
 
 Map shapes are in `data/countries.json` (about 230 KB, 80 KB gzipped). They come from [world-atlas](https://github.com/topojson/world-atlas) 50m countries (Natural Earth), with the UK replaced by England, Wales, Scotland and Northern Ireland from Natural Earth's map units layer so the map can show cricket boards, and Antarctica removed.
 
-D3 7.9.2 and topojson-client 3.1.0 load from jsDelivr at pinned versions with integrity (SRI) hashes. html-to-image 1.11.13 loads the same way, but only when someone clicks **Save image**. If you change a version, update its `integrity` hash too (`openssl dgst -sha384 -binary FILE | openssl base64 -A`).
+D3 7.9.2 and topojson-client 3.1.0 load from jsDelivr at pinned versions with integrity (SRI) hashes. If you change a version, update its `integrity` hash too (`openssl dgst -sha384 -binary FILE | openssl base64 -A`).
 
 ## Editing the data
 
@@ -64,7 +64,7 @@ npx mapshaper merged.geojson -rename-layers countries -simplify 25% keep-shapes 
 
 ## Before publishing
 
-In `index.html`, fill in the commented-out `canonical`, `og:url` and `og:image` tags once the page has its address. A 1200×630 PNG made with **Save image** works as the preview picture.
+In `index.html`, fill in the commented-out `canonical`, `og:url` and `og:image` tags once the page has its address. A 1200×630 PNG works as the preview picture.
 
 ## Extra and cut series tab
 
