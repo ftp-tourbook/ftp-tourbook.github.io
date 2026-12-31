@@ -60,7 +60,7 @@
   // ---------- state ----------
   const YEARS = [2022, 2023, 2024, 2025, 2026];  // series due to start by 31 December 2026
   const STATUSES = ['ftp', 'extra', 'regional', 'cut', 'camp'];
-  const state = { levels: new Set(LEVELS), statuses: new Set(['ftp', 'extra', 'regional']), from: YEARS[0], to: YEARS[YEARS.length - 1], a: '', b: '', big3: true };
+  const state = { levels: new Set(LEVELS), statuses: new Set(['ftp', 'extra']), from: YEARS[0], to: YEARS[YEARS.length - 1], a: '', b: '', big3: true };
   const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const BIG3 = ['ENG', 'AUS', 'IND'];
   const bothBig3 = (x, y) => BIG3.includes(x) && BIG3.includes(y);
@@ -477,7 +477,7 @@
       const names = { ftp: 'in the FTP', extra: 'beyond the FTP', cut: 'cut', camp: 'overseas camp' };
       if (st.join() !== 'ftp,extra') parts.push('Senior: ' + (st.map(k => names[k]).join(', ') || 'none'));
     }
-    if (!state.statuses.has('regional')) parts.push('Regional events and games left out');
+    if (state.statuses.has('regional')) parts.push('Regional events and games included');
     parts.push(state.from === state.to ? String(state.from) : state.from + '–' + state.to);
     if (!state.big3) parts.push('Tours only between England, Australia and India left out');
     return parts.join(' · ');
