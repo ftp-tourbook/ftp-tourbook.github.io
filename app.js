@@ -413,11 +413,13 @@
   function seriesRows() {
     const series = TOURS.filter(t => t.level === 'Senior' && (t.status === 'extra' || t.status === 'cut') && (t.kind === 'bilateral' || t.kind === 'tri'))
       .sort((x, y) => x.start.localeCompare(y.start));
-    const sum = l => l.reduce((n, t) => n + (t.matches || 0), 0);
+    // in some three-team series one side plays fewer matches than the others
+    const played = (t, k) => (t.matchesBy && t.matchesBy[k]) || t.matches || 0;
+    const sum = (l, k) => l.reduce((n, t) => n + played(t, k), 0);
     return Object.keys(TEAMS).filter(k => TEAMS[k].ftp).map(k => {
       const mine = series.filter(t => (t.host === k || t.guests.includes(k)) && inFtp(k, t.start));
       const extra = mine.filter(t => t.status === 'extra'), cut = mine.filter(t => t.status === 'cut');
-      return { k, mine, extra: extra.length, em: sum(extra), cut: cut.length, cm: sum(cut), net: sum(extra) - sum(cut) };
+      return { k, mine, extra: extra.length, em: sum(extra, k), cut: cut.length, cm: sum(cut, k), net: sum(extra, k) - sum(cut, k) };
     }).filter(r => r.mine.length).sort((x, y) => y.net - x.net || tname(x.k).localeCompare(tname(y.k)));
   }
 
@@ -429,9 +431,10 @@
         ${cell(r.extra, r.em)}${cell(r.cut, r.cm)}<td class="num net${r.net < 0 ? ' neg' : ''}">${signed(r.net)}</td></tr>`;
       if (!open) return head;
       return head + r.mine.map(t => {
+        const by = t.matchesBy && t.matchesBy[r.k], n = by || t.matches;
         const cut = t.status === 'cut';
-        return `<tr class="series-row"><td>${esc(fmtDate(t.start))} · <b>${esc(describe(t, r.k))}</b> · ${esc(t.formats)} <span class="tag${cut ? ' neg' : ''}">${cut ? 'Cut' : 'Extra'}</span>${t.note ? `<span class="tour-note">${esc(t.note)}</span>` : ''}</td>
-          <td class="num">${cut ? '' : '+' + matchCount(t.matches)}</td><td class="num">${cut ? '−' + matchCount(t.matches) : ''}</td><td></td></tr>`;
+        return `<tr class="series-row"><td>${esc(fmtDate(t.start))} · <b>${esc(describe(t, r.k))}</b> · ${esc(by ? by + ' ODIs' : t.formats)} <span class="tag${cut ? ' neg' : ''}">${cut ? 'Cut' : 'Extra'}</span>${t.note ? `<span class="tour-note">${esc(t.note)}</span>` : ''}</td>
+          <td class="num">${cut ? '' : '+' + matchCount(n)}</td><td class="num">${cut ? '−' + matchCount(n) : ''}</td><td></td></tr>`;
       }).join('');
     }).join('');
   }
